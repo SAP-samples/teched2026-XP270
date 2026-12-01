@@ -1,8 +1,8 @@
-# Exercise 06 - Observe agent behaviour with SAP Signavio
+# Exercise 06 - Govern your agent in the SAP LeanIX - AI Agent Hub
 
-Metrics tell us *whether* an agent is healthy but they don't tell us *how it actually behaves*. Does our finance agent follow the process we expect? Where does it deviate? Which paths are slow or wasteful? Answering that is **process intelligence** applied to agents — and in the SAP landscape that is **SAP Signavio**.
+Now that we understand our agent and can see it is healthy in Joule Studio, we switch hats. Joule Studio only sees the agents it runs; as the AI Governance Center of Excellence, we need the whole picture — every agent, MCP server, and LLM across the landscape — and a way to formally approve each one for production. That is what the **SAP LeanIX - AI Agent Hub** gives us.
 
-At the end of this exercise, you'll have an understanding of how SAP Signavio mines an agent's execution traces to reveal its real behaviour, and how that complements the monitoring and governance you've already done.
+At the end of this exercise, you'll be familiar with the agent information available in AI Agent Hub, the discovery of agents, the fact sheet structure, and analytics available for an agent.
 
 > [!IMPORTANT]
 > ***System details and credentials for this exercise 🔐*** <br/><br/>
@@ -10,130 +10,91 @@ At the end of this exercise, you'll have an understanding of how SAP Signavio mi
 >
 > | System | URL | Credentials |
 > | ---- | ---- | ---- |
-> | SAP Signavio | https://url.sap/p851or | User `XP270-0NN` (your participant number) |
+> | SAP LeanIX — AI Agent Hub | https://url.sap/9rm72k | User `XP270-0NN` (your participant number) |
 
-## Agent Mining
+## Background
 
-As AI agents become more autonomous, their behaviour becomes more ambiguous. Their decisions happen in milliseconds, driven by complex reasoning or LLM-based inference that isn't visible to the people relying on the results. That leaves critical questions unanswered:
-
-- What specific actions is my agent taking within my processes, and how are they impacting them?
-- Is it acting in compliance with my rules and policies?
-- How much does it cost to run?
-- Is it actually delivering measurable business value?
-
-Without transparency, you risk agents that look efficient on paper but behave unpredictably in practice — introducing errors, inefficiencies, or unnecessary cost.
-
-![Agent Mining process](images/06_agent-mining-process.png)
-
-Every run your agent performs leaves an execution trace — the same raw material you inspected in Joule Studio. **SAP Signavio** ingests these traces and applies **agent mining** to turn invisible autonomy into something you can see, measure, and improve:
-
-- **Trace agent behaviour** — see how the agent makes decisions, navigates process steps, and adapts to different contexts, reconstructed into real process flows
-- **Analyze impact** — measure the agent's influence on key metrics like process time, accuracy, and compliance
-- **Monitor cost** — track the computational and LLM-related expense of each run to keep performance cost-efficient
-- **Benchmark performance** — compare agent iterations and paths across the landscape to find the slow or costly ones and target refinement
-
-Agent mining is available natively for **SAP Joule Agents**, and it extends to **third-party or custom-built agents** too — a single, unified lens across the whole AI landscape.
+The AI Agent Hub automatically discovers agents from connected systems: standard SAP agents, custom agents deployed on Joule Studio, and third-party agents from platforms such as Microsoft Entra ID, Google Cloud, and AWS Bedrock. Whatever its origin, every agent goes through the same review-and-approve process before it enters the governed inventory. The Joule Studio finance agent has been discovered and is waiting for you.
 
 > [!NOTE]
-> This is the same discipline SAP Signavio applies to business processes, now pointed at agents. Instead of mining how a purchase order flows through our systems, we mine how an agent flows through its own decisions and tool calls.
+> Everyone shares one LeanIX workspace, so use your participant number (`XP270-0NN`) to find the agent throughout this exercise.
 
-### Is it just agent monitoring?
+## Step 1 — Orient yourself in the AI Agent Hub
 
-Agent mining is more than monitoring. It is how we move from *running* agents to running them responsibly at scale, letting you:
+👉 In **SAP LeanIX**, open the [**AI Agent Hub Dashboard** ](https://de-6.leanix.net/trainingsystemarchitects/dashboard/529c2cda-ea2c-463c-bb5c-d24e1e7e8960) and get familiar with all the data available to us: **AI Landscape Overview**, **SAP Connections** feeding discovery data in — including Joule Studio, SAP Cloud ALM, and Signavio, the status of our AI Agent Discovery, verification of agents, analytics, etc. There is a lot of valuable data here.
 
-- **Increase transparency** into agent behaviour and decision logic
-- **Control operational cost** by understanding and optimizing LLM usage
-- **Ensure compliance** through auditable decision trails
-- **Continuously improve performance** by learning from live execution
-- **Measure true business value**, not just raw efficiency metrics
-
-The goal is that our agents don't just *work* — but work *transparently*, *efficiently*, and *strategically*.
-
-## Step 1 — Open SAP Signavio
-
-👉 Open **SAP Signavio** and expand the Mine and Analyze section. Select **Analysis Configuration**.
-
-![Analysis configuration in SAP Signavio](images/06_signavio-mine-analyze-analysis-configuration.png)
-
-An analysis configuration is created in SAP Signavio Process Intelligence for the end-to-end processes that we want to analyse. There are two configurations available to us:
-
-- Agent Value & Process Impact
-- Analyze Agent Execution Performance
-
-> [!IMPORTANT]
-> The configuration above have been set up in the tenant to facilitate the analysis of agent behaviour. The ***Agent Value & Process Impact*** configuration is what customers currently get in their tenant by default and ***Analyze Agent Execution Performance*** is a sneak preview on upcoming dashboard that will be available soon.
-
-## Step 2 — Explore the Analyze Agent Execution Performance configuration
-
-The ***Analyze Agent Execution Performance*** configuration provides a high-level overview of your AI agent operations. This configuration is connected to live system data as you can see in the **Data Input** column, its source is a **Data Pipeline**.
+![The AI Agent Hub Dashboard in SAP LeanIX](images/03_ai-agent-hub-dashboard.png)
 
 > [!NOTE]
-> The XP270 users don't have access to the Data Pipeline itself, the screenshots below show the administrator view with access to the data pipeline object.
+> **What you are seeing:** a real-time governance posture — how many agents exist, how many are verified, and how much AI activity is happening in your landscape right now. The **Inventory** holds everything known to the system; the **AI Agent Discovery Inbox** surfaces the items that need your attention.
 
-### The Analyze Agent Execution Performance data pipeline
+## Step 2 — Find the Billing Document Retrieval agent for XP270 in the Discovery Inbox
 
-Under the **Mine and Analyze** section, we get the Data Management section (we can see it in the previous screenshot). Within this section, we can access the data pipeline that feeds the ***Analyze Agent Execution Performance*** configuration.
+👉 Navigate to **Inventory → Inventory Tools** *(top right)* **→ Discovery Inbox → AI Agent Discovery**.
 
-![Data Management section in SAP Signavio](images/06_data-management-in-signavio.png)
+👉 Apply the filter **Status: Action Needed**, add the **Build Type: Custom** filter, then search for the ***billing-document-retrieval-xp270*** agent.
 
-In a data pipeline, you define how the pipeline extracts and transforms data, and where to load the data. A data pipeline can have different source data systems. In the case of the ***Analyze Agent Execution Performance*** configuration, the source is the live SAP-managed system. For a transformed data to be available for custom analysis, you must link analysis configuration to a data pipeline. Within the data pipeline, we can see the overview, connections, schedule and pipeline log.
+![Billing Document Retrieval agent for XP270 in the Discovery Inbox](images/03_billing-document-retrieval-xp270-details.png)
 
-![Data pipeline overview in SAP Signavio](images/06_data-pipeline-overview-in-signavio.png)
+👉 Open your discovery item and review the **Overview** — what the agent claims to do, when it first appeared, its **Build Type** (Custom), and the **Discovered Fact Sheets**: the IT component (the Joule Studio runtime), the provider (SAP), and the agent itself (***billing-document-retrieval-xp270***).
 
-We can inspect the data provided from our data source. In the case of the ***AiAgentMining*** data source, we can see the ***AgentMetadata*** table and all its columns. You might remember seeing this data in SAP LeanIX when checking out the fact sheet for the ***Billing Adjustment Agent***. 
+![The agent's discovery record in the AI Agent Hub](images/03_discovery-inbox.png)
 
-![Agent metadata from data source](images/06_agent-metadata-from-data-source.png)
+👉 Navigate to the **Details** tab and note two links in particular:
 
-We can also control how often the ETL process runs to extract, transform, and load the data from the source system into the pipeline. Lets remember that analysing process data doesn't necessarily require to be real-time; it can be scheduled according to the needs of the analysis.
-
-![Data pipeline schedule in SAP Signavio](images/06_data-pipeline-schedule-in-signavio.png)
-
-Back in the Overview of the data pipeline, we can see the 10 most recent runs of the pipeline. This allows us to track the execution history, identify any failures or delays, and ensure that the data is being processed as expected. In the log below we can see how it is running on a schedule and it also includes a manual run.
-
-![Data pipeline recent runs in SAP Signavio](images/06_data-pipeline-recent-runs-in-signavio.png)
-
-### The Analyze Agent Execution Performance dashboard
-
-👉 Select the ***Analyze Agent Execution Performance*** configuration and then the dashboard available.
-
-![Analyze Agent Execution Performance dashboard in SAP Signavio](images/06_analyze-agent-execution-performance-dashboard.png)
-
-As mentioned in exercise 3, agent data shown in Signavio is available only if we've first enabled Agent Mining in the agent fact sheet in SAP LeanIX. Therefore, we will not see all agents from the landscape here.
-
-👉 We are in the ***Improve AI Agent Operations*** tab of the dashboard. Explore the data available here.
-
-![Dashboard - Improve AI agent operations in SAP Signavio](images/06_dashboard-improve-ai-agent-operations.png)
-
-Within the dashboard, we can navigate through multiple tabs to analyze different aspects of agent performance and impact.
-
-👉 Navigate to the ***Ensure User Interaction Quality*** tab and explore the data available.
-
-![Ensure User Interaction Quality tab in SAP Signavio](images/06_ensure-user-interaction-quality-tab.png)
-
-## Step 3 — Explore the Agent Value & Process Impact configuration
-
-Now, we will explore the ***Agent Value & Process Impact*** dashboard to give you a glimpse of the future potential and impact of AI agents on business processes. There is a shift here where we focus more on the business side of things and different terminology is being used, e.g. having an understanding on the different business objects involved and how agents contribute to their value and process impact.
-
-👉 Navigate to **Mine and Analyze** > **Process Analysis**. Select the ***Agent Value & Process Impact*** dashboard and get familiar with the data presented there.
-
-![Agent Value & Process Impact dashboard in SAP Signavio](images/06_agent-value-process-impact-dashboard.png)
+- the **Joule Studio link**, which opens the agent project you explored in Exercise 5;
+- the **Cloud Identity Services link**, which shows the agent's **identity record** — confirming the agent has a registered identity, so authentication, access policies, and user authorizations can be managed there. You will not have access to the Cloud Identity Services but screenshots have been provided in the workshop material for reference.
 
 > [!IMPORTANT]
-> **Why this matters:** behaviour mining closes the operate loop. Monitoring (Joule Studio, Cloud ALM) tells you an agent needs attention; governance (AI Agent Hub) controls its lifecycle and approval; and behaviour mining (Signavio) gives you the evidence to decide *what to change* — refine a prompt, fix a tool, or retire the agent.
+> **Why this matters:** the Details page shows whether the agent runs in a **productive** environment. If it does, real users may already be interacting with it — potentially against live SAP S/4HANA Cloud data — before any governance review has taken place. That is exactly the gap that an Enterprise Architect should be closing.
+
+> [!TIP]
+> If you want to learn more about the entire governance process of AI Agents in SAP LeanIX, check out **BT161 - SAP AI Agent Hub: AI Governance Workshop from Discovery to Decommissioning** (https://github.com/SAP-Samples/teched2026-BT161).
+
+## Step 3 — The Billing Adjustment Agent
+
+We've seen how to discover the Billing Document Retrieval agent in the AI Agent Hub and review its details. Now let's get familiar with the data available for a fully governed agent, e.g. Billing Adjustment Agent.
+
+👉 Select the **Inventory** tab and filter the list by ***Billing Adjustment Agent***.
+
+![The Billing Adjustment Agent in the inventory](images/03_billing-adjustment-agent-filter.png)
+
+👉 Select the ***Billing Adjustment Agent*** and explore the fact sheet:
+
+![Billing Adjustment Agent fact sheet](images/03_billing-adjustment-agent-fact-sheet.png)
+
+- **Relations Explorer** — visualize which IT components, business capabilities, and other fact sheets this agent is connected to
+- **Analytics** tab — view usage data: sessions, first/last active
+- **Verification status** — confirm the agent is verified; also check whether the **Billing Adjustment Agent** in the inventory is verified
+- **Subscriptions** — see who is assigned as Responsible and Observer
+- **Last Updated** tab — this is the change log for the fact sheet; it shows the history of every governance action taken on this record
+
+> **This is your audit trail.** Every field change, subscription update, and verification decision is recorded here. This is what a complete governance record looks like when you have finished today's exercises.
+
+## Step 4 — Agent Analytics in LeanIX
+
+SAP LeanIX gets agent usage data from SAP Cloud ALM. This allows Enterprise Architects to understand how agents are being used, track their activity, and make informed governance decisions based on real usage metrics.
+
+👉 Navigate to the fact sheet's **Analytics** tab. Here you can view usage data such as sessions, first active, and last active dates. These data comes from SAP Cloud ALM, you can see the Monitor Agent Health button on the top right corner, which will take you directly to SAP Cloud ALM.
+
+![Agent Analytics tab](images/03_billing-adjustment-agent-analytics.png)
+
+There is also a connection with SAP Signavio where we can see if mining is active for the agent. Similar to Cloud ALM, we can access SAP Signavio directly by selecting the **Agent Behaviour on SAP Signavio** button.
+
+![SAP Signavio mining status for the agent](images/03_agent-signavio-status.png)
+
+> [!IMPORTANT]
+> From SAP LeanIX we not only establish governance on our agents but we also control which data is mined in SAP Signavio. A fact sheet needs to be created for an agent so that we can initiate the mining process and its data to be available in SAP Signavio. Meaning, our ungoverned agents will not have their behaviour mined until they are properly registered and configured in SAP LeanIX.
 
 ## Summary
 
-We've seen how SAP Signavio turns raw execution traces into mined behaviour — real process flows, conformance to the expected process, and performance benchmarking across the landscape. Together with Joule Studio monitoring, Cloud ALM operations dashboards, the AI Agent Hub governance record, and the Cloud Identity Services access model, you now have the full picture of operating an agent responsibly at scale: build, monitor, govern, observe, and improve.
-
-That completes the hands-on workshop. You have operated an AI agent end to end: understood it, monitored it in Joule Studio, understood its governance in the AI Agent Hub, got familiar with its identity in Cloud Identity Services, observed it in Cloud ALM, and mined its behaviour with Signavio — the full operations and governance picture for enterprise AI agents on the SAP Business AI Platform.
+In this exercise, you have explored two agents: the Billing Document Retrieval agent and the Billing Adjustment Agent, one recently added and the other an existing governed agent. You have located them in the inventory, reviewed their fact sheets, examined their relations and analytics, and understood how SAP Cloud ALM and SAP Signavio integrate with LeanIX to provide usage and mining data.
 
 ## Further Study
 
-* [SAP Signavio Process Intelligence](https://help.sap.com/docs/signavio-process-intelligence?locale=en-US)
-* [Data Pipelines in SAP Signavio](https://help.sap.com/docs/signavio-process-intelligence/onboarding-and-data-integration-guide/data-pipelines?locale=en-US)
-* [SAP AI Agent Mining connector](https://help.sap.com/docs/signavio-process-intelligence/onboarding-and-data-integration-guide/connector-sap-ai-agent-mining?locale=en-US&version=SHIP&state=PRODUCTION)
-* [Agentic AI and AI Agents on SAP Business AI Platform (reference architecture)](https://architecture.learning.sap.com/docs/ref-arch/98efa0)
+* [AI Agent Discovery (SAP Help Portal)](https://help.sap.com/docs/LEANIX)
+* [AI Agent Hub (reference architecture)](https://architecture.learning.sap.com/docs/ref-arch/jkg4j2)
 
 ## Next
 
-Return to the 👉 [hands-on workshop overview](../../README.md).
+Continue to 👉 [Exercise 07 - Manage access with SAP Cloud Identity Services](../ex7/README.md)
