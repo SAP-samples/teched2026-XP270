@@ -2,7 +2,7 @@
 
 In this exercise, you will learn how to interact with agents via Joule Work and this will help you understand the broader picture on how end users would work with agents in an ineractive manner.
 
-# Exercise 2.1 - Invoke Feedback Classifier Agent by interacting with Joule Work
+# Exercise 02.1 - Invoke Feedback Classifier Agent by interacting with Joule Work
 
 1. Using a browser (preferably Chrome) launch Joule Work: https://747401964.eu10.sapdas.cloud.sap/new/conversations with user ad161-XXX and the password provided by the instructor. XXX is a placeholder for a number that the instructor assigned to you.
 
@@ -23,7 +23,7 @@ In this exercise, you will learn how to interact with agents via Joule Work and 
     <br>![](./images/4.JouleResponse-Insights-References.png)
 
 
-# Exercise 2.2 - Invoke  by interacting with Joule Work
+# Exercise 02.2 - Invoke  by interacting with Joule Work
 
 1. Start a new Conversation by selecting Joule Work > Conversations > + New and start a new Conversation
 
@@ -38,4 +38,4 @@ In this exercise, you will learn how to interact with agents via Joule Work and 
 
 You've now interacted with Joule to invoke agents that have been created and deployed. 
 
-Continue to - [Exercise 2 - Monitor Solutions and Agents with Joule Studio](../ex2/README.md)
+Continue to - [Exercise 03 - Monitor Solutions and Agents with Joule Studio](../ex3/README.md)

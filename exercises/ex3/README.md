@@ -1,8 +1,8 @@
-# Exercise 3 - Monitor Solutions and Agents with Joule Studio
+# Exercise 03 - Monitor Solutions and Agents with Joule Studio
 
 In this exercise, we will monitor deployed solutions and step into agent monitoring and traces
 
-## Exercise 3.1 Solution Status
+## Exercise 03.1 Solution Status
 
 After completing these steps you will learn how to understand if the solution and comprising agent is running, deployment history and if invocations have been successful. 
 
@@ -34,7 +34,7 @@ After completing these steps you will learn how to understand if the solution an
     <br>
     <br>![](./images/6.DeploymentHistory.png)
 
-## Exercise 3.2 Agent Monitoring
+## Exercise 03.2 Agent Monitoring
 
 After completing these steps you will learn how to monitor agents and get into details of a single invocation
 
@@ -50,7 +50,7 @@ After completing these steps you will learn how to monitor agents and get into d
     <br>
     <br>![](./images/9.AgentTraceDetails.png)
 
-## 3.3 Solution Status and Agent Monitoring of Solution 'Read products from S/4HANA'
+## 03.3 Solution Status and Agent Monitoring of Solution 'Read products from S/4HANA'
 
 1. Select Joule Work > Joule Studio > Read products from S/4HANA
     <br>
@@ -65,4 +65,4 @@ After completing these steps you will learn how to monitor agents and get into d
 
 You've now understand how to check the current status of the solution and it's artifacts. You know how to test out the solution and monitor a solution.
 
-Continue to - [Exercise 3 - Build, Test, Deploy and Operate an agentic solution with Joule Studio](../ex3/README.md)
+Continue to - [Exercise 04 - Build, Test, Deploy and Operate an agentic solution with Joule Studio](../ex4/README.md)

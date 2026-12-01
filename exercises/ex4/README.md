@@ -1,8 +1,8 @@
-# Exercise 4 - Build, Test, Deploy and Operate an agentic solution with Joule Studio
+# Exercise 04 - Build, Test, Deploy and Operate an agentic solution with Joule Studio
 
 In this exercise, we will create a soluton that would comprise of an agent and mcp servers that would interact with S/4HANA Public Cloud to retrieve information on products. The solution would then be tested, deployed & monitored. You will also interact with the agent that you created in Joule Work Conversations. 
 
-## Exercise 4.1 Create a solution via Joule Studio
+## Exercise 04.1 Create a solution via Joule Studio
 
 After completing these steps you would have created a solution that comprise of an agent and mcp servers that would interact with S/4HANA Public Cloud to retrieve information on products. 
 
@@ -59,7 +59,7 @@ After completing these steps you would have created a solution that comprise of 
       <br>
       <br>![](./images/13.ExecuteSpec.png)
 
-## Exercise 4.2 Observe the artifacts created and explore the tests generated
+## Exercise 04.2 Observe the artifacts created and explore the tests generated
 
 After completing these steps you will have learnt more about the agent and mcp server created and the generated automated tests
 
@@ -79,7 +79,7 @@ After completing these steps you will have learnt more about the agent and mcp s
 
 4. Navigate to File tree and observe the files created for the solution
 
-## Exercise 4.3 Test your Agent
+## Exercise 04.3 Test your Agent
 
 After completing these steps you will have learnt how to test your agent that does not hit the backend systems
 
@@ -94,7 +94,7 @@ After completing these steps you will have learnt how to test your agent that do
       <br>
       <br>![](./images/19.TestAgent-2.png)  
 
-## Exercise 4.4 Deploy your Agent
+## Exercise 04.4 Deploy your Agent
 
 After completing these steps you will learn how to deploy and understand the status of your solution and artifacts within the solution
 
@@ -111,7 +111,7 @@ After completing these steps you will learn how to deploy and understand the sta
       <br>
       <br>![](./images/22.DeploymentHistory.png)  
 
-## Exercise 4.5 Try out your Agent with Joule Studio and Joule Work Conversations
+## Exercise 04.5 Try out your Agent with Joule Studio and Joule Work Conversations
 
 After completing these steps you will learn test your agent as an end user. 
 
@@ -142,7 +142,7 @@ After completing these steps you will learn test your agent as an end user.
       <br>
       <br>![](./images/24.AgentName.png)
 
-## Exercise 4.6 Monitor your Agent
+## Exercise 04.6 Monitor your Agent
 
 After completing these steps you will learn how your agent is performing in the real world. You can monitor and understand it's success rate and get details of each execution.
 
@@ -157,4 +157,4 @@ After completing these steps you will learn how your agent is performing in the 
 
 You've now created a soltion comprising of an agent and mcp server. You now understand the different steps, the lifecycle and are in a position to deploy, run and monitor the solution and agent. 
 
-Continue to - [Exercise 4 - Push your agentic solutions to git and promote to production](../ex4/README.md)
+Continue to - [Exercise 05 - Explore and monitor your agent in Joule Studio](../ex5/README.md)
