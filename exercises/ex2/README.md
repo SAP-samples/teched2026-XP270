@@ -1,20 +1,40 @@
-# Exercise 02 - Invoke Agents by interacting with Joule Work
+# Exercise 1 - Invoke Agents by interacting with Joule Work
 
-In this exercise, you will learn how to interact with agents via Joule Work and this will help you understand the broader picture on how end users would work with agents in an ineractive manner.
+In this exercise, you will learn how to interact with agents via Joule Work and this will help you understand the broader picture on how end users would work with agents in an interactive manner.
 
-# Exercise 02.1 - Invoke Feedback Classifier Agent by interacting with Joule Work
+# Exercise 1.1 - Invoke Feedback Classifier Agent by interacting with Joule Work
 
-1. Using a browser (preferably Chrome) launch Joule Work: https://747401964.eu10.sapdas.cloud.sap/new/conversations with user ad161-XXX and the password provided by the instructor. XXX is a placeholder for a number that the instructor assigned to you.
+1. Using a browser (preferably Chrome) launch Joule Work: [https://747238487.eu10.sapdas.cloud.sap/new/conversations](https://747238487.eu10.sapdas.cloud.sap/new/conversations) with user **AC391473UXX** and the password provided by the instructor. XX is a placeholder for a number that the instructor assigned to you.
 
-2. Select Joule Work > Conversations > + New and start a new Conversation. You will find the Conversations button in the left side pane.
+2. Select Joule Work > Conversations > **+ New** and start a new Conversation. You will find the Conversations button in the left side pane.
 
-3. In a new conversation ask Joule to classiy sentiment using an existing agent`use @sentiment-classifier-agent to classify sentiment "The latest application update causes the system to crash every time I open the reports tab. This bug is severely disrupting our daily workflow."`
-   <br>
-   <br>![](./images/1.ClassifySentiment.png)
+3. In a new conversation ask Joule to classify sentiment using an existing agent`use @sentiment-classifier-agent to classify sentiment "The latest application update causes the system to crash every time I open the reports tab. This bug is severely disrupting our daily workflow."`
 
-4. Observe it's response
+> This agent has been deployed upfront to this tenant.
+
+   ![](./images/1.ClassifySentiment.png)
+
+**Agentic Thinking** mode is preselected in your Joule Work environment.
+In **agentic thinking** mode, Joule provides advanced orchestration for complex, multi-step tasks. When activated, it uses a reasoning engine to autonomously plan, decompose, and execute tasks step by step.
+
+In this mode, Joule can support you with the following tasks:
+- Use AI to generate files such as presentations, PDFs, spreadsheets, documents, and HTML pages based on your business data. 
+- Support queries that require interpretation and bring data into context, including complex calculations.
+- Handle complex queries that require fetching data from SAP business systems, documents, and the web.
+- Select and combine agent skills dynamically to complete your task.
+- Iterate through multiple steps until the task is complete.
+
+Use **agentic thinking** mode when you need to:
+- Complete complex tasks that require multiple steps.
+- Pull data from multiple sources and generate comprehensive insights.
+- Analyze documents and create professional outputs.
+- Perform sophisticated queries that require reasoning across different data sources.
+
+4. Now observe Joule Works response to your request
    <br>
    <br>![](./images/2.JouleResponse.png)
+
+> Please be aware that responses and the actual output might vary. The screenshot should illustrate a possible response.
 
 5. Explore the response details which includes the steps it took and the references it made use of
     <br>
@@ -22,12 +42,15 @@ In this exercise, you will learn how to interact with agents via Joule Work and 
     <br>
     <br>![](./images/4.JouleResponse-Insights-References.png)
 
+*The actual response and details might vary due to changes on the service.*
 
-# Exercise 02.2 - Invoke  by interacting with Joule Work
+# Exercise 1.2 - Invoke by interacting with Joule Work
 
-1. Start a new Conversation by selecting Joule Work > Conversations > + New and start a new Conversation
+In the
 
-3. In a new conversation ask Joule to list products using Product Information Agent `use @product-master-data-agent-72mj4 to list products`
+1. Start a new Conversation by selecting Joule Work > Conversations > **+ New** and start a new Conversation
+
+3. In a new conversation ask Joule to list products using Product Information Agent `use @product-master-data-agent-soucd to list available products`
    <br>
    <br>![](./images/5.listProducts.png)
 
@@ -38,4 +61,4 @@ In this exercise, you will learn how to interact with agents via Joule Work and 
 
 You've now interacted with Joule to invoke agents that have been created and deployed. 
 
-Continue to - [Exercise 03 - Monitor Solutions and Agents with Joule Studio](../ex3/README.md)
+Continue to - [Exercise 2 - Monitor Solutions and Agents with Joule Studio](../ex2/README.md)
