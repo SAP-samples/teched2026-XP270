@@ -54,11 +54,15 @@ In the
    <br>
    <br>![](./images/5.listProducts.png)
 
-4. Observe it's response, response details, steps it took and references it made use of
+4. Observe it's response, response details, steps it took and references it made use of.
 
+5. As **agentic thinking** is turn on and Jole Work uses multi-mode model, you can also upload files and combine queries in one conversation.
+
+
+Find also further details in the [SAP Help documentation for Joule Work](https://help.sap.com/docs/joule-work/services/welcome-to-joule-work).
 
 ## Summary
 
-You've now interacted with Joule to invoke agents that have been created and deployed. 
+You've now interacted with Joule Work to invoke agents that have been created and deployed upfront. The agent used to retrieve product data 
 
 Continue to - [Exercise 2 - Monitor Solutions and Agents with Joule Studio](../ex2/README.md)

@@ -1,6 +1,6 @@
 # Exercise 05 - Explore and monitor your agent in Joule Studio
 
-In a previous exercise we described what an agent is. Now let's meet the real one. GlobalFlex AG's finance team deployed a custom agent on Joule Studio to tackle a very concrete problem — and as the people responsible for operating it, our first job is to understand what it does and whether it is healthy.
+In a previous exercise we described what an agent is, how you interact with agents in Joule Work and how you develop and deploy an agent. Now let's meet the real one. GlobalFlex AG's finance team deployed a custom agent on Joule Studio to tackle a very concrete problem — and as the people responsible for operating it, our first job is to understand what it does and whether it is healthy.
 
 At the end of this exercise, you'll have successfully explored the finance agent in Joule Studio and used its built-in observability to judge whether it is running well.
 

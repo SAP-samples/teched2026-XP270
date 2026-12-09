@@ -10,15 +10,19 @@ This repository contains the material for the **DSAG Thementage KI 2026 - Get Ha
 
 As AI agents move from prototype to production, the real challenge shifts from building to operating. This hands-on session gives you direct experience managing AI agents responsibly at scale on the SAP Business AI Platform — covering the orchestration, monitoring, observability, and access control patterns that enterprise deployments demand.
 
-Across the exercises you will follow a single agent through its whole life: you'll explore and monitor a custom agent in **Joule Studio**, govern it and manage its lifecycle in the **SAP LeanIX AI Agent Hub** (together with the MCP servers it relies on and its identity in **SAP Cloud Identity Services**), observe its behaviour in **SAP Cloud ALM** and **SAP Signavio**, and see where it all fits in the reference architectures published on the **SAP Architecture Center**.
+Across the exercises you will follow a single agent through its whole life: you'll explore running agents, build agents and monitor a custom agent in **Joule Studio**, govern it and manage its lifecycle in the **SAP LeanIX AI Agent Hub** (together with the MCP servers it relies on and its identity in **SAP Cloud Identity Services**), observe its behaviour in **SAP Cloud ALM** and **SAP Signavio**, and see where it all fits in the reference architectures published on the **SAP Architecture Center**.
+
+This session should give you the context and understanding of SAP Business AI Platform together with the integrated offering of SAP-managed Joule.
 
 ![Agentic AI & AI agents architecture diagram](images/xp270.png)
 
 ## Requirements
 
-Basic knowledge of AI agents and the SAP Business AI Platform is recommended. No prior experience with Joule Studio or SAP LeanIX is required — we will introduce each one as we go.
+Basic knowledge of AI agents and the SAP Business AI Platform is recommended. No prior experience with Joule Work, Joule Studio or SAP LeanIX is required — we will introduce each one as we go.
 
 ## Business Scenario
+
+In the first part of the hands-on tutorials, you will get a general understanding in Joule Work, see how you develop and build agents in a 
 
 Throughout this workshop you work for **GlobalFlex AG**, a manufacturer of custom industrial components. GlobalFlex runs SAP S/4HANA Cloud as its ERP backbone and has a fast-growing set of AI agents, introduced by different lines of business — often without central visibility. You are part of the newly established **AI Governance Center of Excellence**, and your job is to operate these agents responsibly: understand what they do, keep them observable, govern their lifecycle, and control who can access them.
 
