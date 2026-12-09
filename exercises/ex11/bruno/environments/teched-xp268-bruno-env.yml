@@ -1,0 +1,20 @@
+name: teched-xp268-bruno-env
+variables:
+  - name: ias_host
+    value: 
+  - name: client_id
+    value: 
+  - secret: true
+    name: client_secret
+  - name: username
+    value: xp268-XXX
+  - secret: true
+    name: password
+  - name: agent_gateway_resource
+    value: urn:sap:identity:application:provider:name:agent-gateway
+  - name: agent_gateway_host
+    value: 
+  - name: joule_agent_agent_card_url
+    value: 
+  - name: joule_agent_a2a_server_url
+    value: 

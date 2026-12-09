@@ -1,8 +1,9 @@
 # Exercise 00 - Getting Started
 
 Before we start operating our AI agent, let's make sure you can reach the systems we will use during the session and get your bearings in each one.
+The first part of the exercises (exercise 1 to 5) is operated in another system than the later ones (exercise 6 -11).
 
-In this session you take the role of a member of the **AI Governance Center of Excellence** at **GlobalFlex AG** (see the [business scenario](../../README.md#business-scenario) in the main README). A custom finance agent has already been deployed on Joule Studio. Over the next exercises you will explore it, monitor it, govern it, and observe how it behaves — the full "day in the life" of operating an agent at scale.
+In this session you take the role of a member of the **AI Governance Center of Excellence** at **GlobalFlex AG** (see the [business scenario](../../README.md#business-scenario) in the main README). First a custom agent needs to be build. And later you walk through a scenario where a custom finance agent has already been deployed on Joule Studio. Over the next exercises you will explore it, monitor it, govern it, and observe how it behaves — the full "day in the life" of operating an agent at scale.
 
 At the end of this exercise, you'll have successfully logged in to the systems you need and understood what each one is for.
 
@@ -11,8 +12,9 @@ At the end of this exercise, you'll have successfully logged in to the systems y
 > These are the systems you will use. They are listed **once, here** — later exercises refer to them by name. Your trainer will share the actual URLs and credentials at the start of the session; wherever you see a `<PLACEHOLDER>` below, use the value provided to you.
 >
 > | System | URL | Credentials |
-> | ---- | ---- | ---- |
-> | Joule Studio | https://url.sap/fc8j65 | User `XP270-0NN` (your participant number) |
+> | Joule Work + Joule Studio (ex1-5)| [https://747238487.eu10.sapdas.cloud.sap/new/conversations](https://747238487.eu10.sapdas.cloud.sap/new/conversations) | User `AC391473UXX` (your participant number) |
+> | SAP S/4HANA Public Cloud (ex6-11)| [https://my427029.s4hana.cloud.sap/](https://my427029.s4hana.cloud.sap/) | User `AC391473UXX` (your participant number)|
+> | Joule Studio (ex6-11)| https://url.sap/fc8j65 | User `XP270-0NN` (your participant number) |
 > | SAP LeanIX — AI Agent Hub | https://url.sap/9rm72k | User `XP270-0NN` (your participant number) |
 > | SAP Cloud Identity Services | N/A | Presenter demo — no login required |
 > | SAP Cloud ALM | https://url.sap/a3ml53 | User `XP270-0NN` (your participant number) |
@@ -21,7 +23,7 @@ At the end of this exercise, you'll have successfully logged in to the systems y
 
 ## Your participant number
 
-Every participant has their own Joule Studio user and their own copy of the finance agent so you can work without affecting anyone else.
+Every participant has their own Joule Work, Joule Studio user and their own copy of the finance agent so you can work without affecting anyone else.
 
 👉 Note your **participant number** — it is the two-digit suffix of your Joule Studio user, in the form `XP270-0NN` (for example, `XP270-007`, where your number is `07`). You will reuse this number throughout the session to login to the different systems.
 

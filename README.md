@@ -40,12 +40,14 @@ The agent at the centre of the story is a **finance agent** running on Joule Stu
 - [Exercise 7 - Manage access with SAP Cloud Identity Services](exercises/ex7/README.md)
 - [Exercise 8 - Observe your agent in SAP Cloud ALM](exercises/ex8/README.md)
 - [Exercise 9 - Observe agent behaviour with SAP Signavio](exercises/ex9/README.md)
+- [Exercise 10 - Integration with Third-Party Agents](exercises/ex10/README.md)
+- [Exercise 11 - Call the Joule Agent via SAP's Agent Gateway](exercises/ex11/README.md)
 
 The system details and credentials you need are listed once, in [Getting Started](exercises/ex0/README.md).
 
 ## Related Sessions
 
-This workshop is the hands-on complement to the following sessions in the **Build Enterprise-Grade AI Governance as a Foundation** subtrack. Attending them before or after this workshop will deepen your understanding.
+This workshop is the hands-on complement to the following sessions in the **Build Enterprise-Grade AI Governance as a Foundation** subtrack. Attending them before or after this workshop will deepen your understanding. You can also check the content under [https://github.com/SAP-samples/teched2026-<Sessoion ID>](https://github.com/SAP-samples/teched2026-<Sessoion ID>)
 
 | Session | Type | Title | Why it's relevant to this workshop |
 |---------|------|-------|-------------------------------------|

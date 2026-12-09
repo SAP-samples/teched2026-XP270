@@ -73,4 +73,4 @@ We now share a working definition of an agent — natural language in, governed 
 
 ## Next
 
-Continue to 👉 [Exercise 02 - Explore and monitor your agent in Joule Studio](../ex2/README.md)
+Continue to 👉 [Exercise 02 - Invoke Agents by interacting with Joule Work](../ex2/README.md)

@@ -1,8 +1,8 @@
-# Exercise 1 - Invoke Agents by interacting with Joule Work
+# Exercise 02 - Invoke Agents by interacting with Joule Work
 
 In this exercise, you will learn how to interact with agents via Joule Work and this will help you understand the broader picture on how end users would work with agents in an interactive manner.
 
-# Exercise 1.1 - Invoke Feedback Classifier Agent by interacting with Joule Work
+# Exercise 2.1 - Invoke Feedback Classifier Agent by interacting with Joule Work
 
 1. Using a browser (preferably Chrome) launch Joule Work: [https://747238487.eu10.sapdas.cloud.sap/new/conversations](https://747238487.eu10.sapdas.cloud.sap/new/conversations) with user **AC391473UXX** and the password provided by the instructor. XX is a placeholder for a number that the instructor assigned to you.
 
@@ -17,14 +17,16 @@ In this exercise, you will learn how to interact with agents via Joule Work and 
 **Agentic Thinking** mode is preselected in your Joule Work environment.
 In **agentic thinking** mode, Joule provides advanced orchestration for complex, multi-step tasks. When activated, it uses a reasoning engine to autonomously plan, decompose, and execute tasks step by step.
 
-In this mode, Joule can support you with the following tasks:
-- Use AI to generate files such as presentations, PDFs, spreadsheets, documents, and HTML pages based on your business data. 
+In this mode, Joule can support you with the following task
+
+- Use AI to generate files such as presentations, PDFs, spreadsheets, documents, and HTML pages based on your business data.
 - Support queries that require interpretation and bring data into context, including complex calculations.
 - Handle complex queries that require fetching data from SAP business systems, documents, and the web.
 - Select and combine agent skills dynamically to complete your task.
 - Iterate through multiple steps until the task is complete.
 
 Use **agentic thinking** mode when you need to:
+
 - Complete complex tasks that require multiple steps.
 - Pull data from multiple sources and generate comprehensive insights.
 - Analyze documents and create professional outputs.
@@ -44,7 +46,7 @@ Use **agentic thinking** mode when you need to:
 
 *The actual response and details might vary due to changes on the service.*
 
-# Exercise 1.2 - Invoke by interacting with Joule Work
+# Exercise 2.2 - Invoke by interacting with Joule Work
 
 In the
 
@@ -56,13 +58,15 @@ In the
 
 4. Observe it's response, response details, steps it took and references it made use of.
 
-5. As **agentic thinking** is turn on and Jole Work uses multi-mode model, you can also upload files and combine queries in one conversation.
+5. As **agentic thinking** is turn on and Joule Work uses multi-mode model, you can also upload files and combine queries in one conversation.
+
+**Feel free to try and test out yourself!**
 
 
 Find also further details in the [SAP Help documentation for Joule Work](https://help.sap.com/docs/joule-work/services/welcome-to-joule-work).
 
 ## Summary
 
-You've now interacted with Joule Work to invoke agents that have been created and deployed upfront. The agent used to retrieve product data 
+You've now interacted with Joule Work to invoke agents that have been created and deployed upfront. The agent used to retrieve product data.
 
-Continue to - [Exercise 2 - Monitor Solutions and Agents with Joule Studio](../ex2/README.md)
+Continue to - [Exercise 03 - Monitor Solutions and Agents with Joule Studio](../ex3/README.md)
