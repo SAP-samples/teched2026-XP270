@@ -17,9 +17,16 @@ The exercises use Bruno API collections and configuration files from this reposi
 
 ```bash
 git clone https://github.com/SAP-samples/teched2026-XP270.git
-git switch dsag_ai_days
 cd teched2026-XP270
+git switch dsag_ai_days
 ```
+
+Using following command you can check that you are in the correct branch `dsag_ai_days`
+
+```bash
+git branch --show-current
+```
+
 <br>![](./images/cmd-1.png)
 
 2. You will point the Bruno API client at this repository's collection in Exercise 11 — so keep the terminal handy.

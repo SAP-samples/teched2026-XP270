@@ -111,11 +111,11 @@ You run discovery with the provided Bruno collection, starting from the same OAu
 
 1. Open Bruno (discard the welcome screen if it pops up) and open the provided collection from [`exercises/ex11/bruno/`](./bruno/) (if not already imported). 
 <br>![](./images//bruno-5.png)
-Select the folder [`exercises/ex2/bruno/`](./bruno/)
+Select the folder [`exercises/ex11/bruno/`](./bruno/)
 
 > **No Bruno installation?** Run the same API calls from [macOS Terminal or Windows PowerShell with curl](./bruno/CURL.md).
 
-    Configure the environment variables:
+Configure the environment variables:
     <br>![](./images//bruno-6.png)
     <br>![](./images//bruno-7.png)
 

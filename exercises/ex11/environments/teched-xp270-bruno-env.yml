@@ -1,4 +1,4 @@
-name: teched-xp268-bruno-env
+name: teched-xp270-bruno-env
 variables:
   - name: ias_host
     value: https://teched02.accounts.cloud.sap
