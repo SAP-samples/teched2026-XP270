@@ -52,15 +52,15 @@ In the
 
 1. Start a new Conversation by selecting Joule Work > Conversations > **+ New** and start a new Conversation
 
-3. In a new conversation ask Joule to list products using Product Information Agent `use @product-master-data-agent-soucd to list available products`
+2. In a new conversation ask Joule to list products using Product Information Agent `use @product-master-data-agent-soucd to list available products`
    <br>
    <br>![](./images/5.listProducts.png)
 
-4. Observe it's response, response details, steps it took and references it made use of.
+3. Observe it's response, response details, steps it took and references it made use of.
 
-5. As **agentic thinking** is turn on and Joule Work uses multi-mode model, you can also upload files and combine queries in one conversation.
+4. As **agentic thinking** is turn on and Joule Work uses multi-mode model, you can also upload files and combine queries in one conversation.
 
-**Feel free to try and test out yourself!**
+**Feel free to try and test out yourself using different prompts!**
 
 
 Find also further details in the [SAP Help documentation for Joule Work](https://help.sap.com/docs/joule-work/services/welcome-to-joule-work).

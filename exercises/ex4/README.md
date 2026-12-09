@@ -1,20 +1,42 @@
 # Exercise 04 - Build, Test, Deploy and Operate an agentic solution with Joule Studio
 
-In this exercise, we will create a soluton that would comprise of an agent and mcp servers that would interact with S/4HANA Public Cloud to retrieve information on products. The solution would then be tested, deployed & monitored. You will also interact with the agent that you created in Joule Work Conversations. 
+In this exercise, we will create a solution that would comprise of an agent and mcp servers that would interact with SAP S/4HANA Public Cloud to retrieve information on products. The solution would then be tested, deployed & monitored. You will also interact with the agent that you created in Joule Work Conversations.
 
 ## Exercise 04.1 Create a solution via Joule Studio
 
-After completing these steps you would have created a solution that comprise of an agent and mcp servers that would interact with S/4HANA Public Cloud to retrieve information on products. 
+After completing these steps you would have created a solution that comprise of an agent and mcp servers that would interact with a SAP S/4HANA Public Cloud system to retrieve information on products.
+Generate production-ready agentic solutions based on an approved specification.
+Joule Studio helps you create the solution that best meets your requirements.
+In this exercise you will create a custom Joule agent as solution.
+Agents are AI-powered assistants built in Joule Studio that understand natural language, access SAP data, and execute tasks. They function as intelligent digital assistants that answer questions, perform operations, and provide insights through conversation.
 
-1. Log-in to Joule Work & Navigate to Joule Studio
+**What Are Agents**
+
+An agent ...
+
+- Understands natural language: You can ask questions or give commands in plain language.
+- Accesses SAP systems: Connects to SAP S/4HANA and other systems through MCP (Model Context Protocol) tools via Agent Gateway.
+- Uses tools: Performs specific actions (query data, analyze trends, generate insights).
+- Makes decisions: Determines which APIs to call based on context.
+
+Communicates with other agents: Discovers and invokes other agents via the A2A (Agent-to-Agent) protocol.
+
+To create an effective agent, you should define a clear intent statement by describing the specific analysis or tasks that the agent should perform, the exact SAP data it requires for access, and the business challenge you are aiming to solve.
+
+1. Log-in to [Joule Work](https://747238487.eu10.sapdas.cloud.sap/new/build/) & Navigate to Joule Studio and start to create a new solution.
    <br>
    <br>![](./images/1.JouleStudio.png)
 
+   <br>![](./images/1.JouleStudio1.png)
+
 2. Create a new Solution
-    - Name: `Read product information from S/4HANA`
+    - Name: `Read product information from SAP S/4HANA - AC391473UXX` (*Please make your user unique by appending your assigned number*)
     - Description: `An AI agent that enables Sales Representatives to ask natural language questions about product master data from SAP S/4HANA Public Cloud Edition and receive instant, accurate answers.`
     - Ensure that `"Quick Create"` is `not checked`
     <br>![](./images/2.CreateANewSolution.png)
+
+The Intent step shapes the entire solution that Joule Studio builds for you. A well-defined intent leads to more accurate requirements, better API selections, and a solution that closely matches your actual business needs.
+The Intent step consists of AI-driven discovery as well as clarifying questions (disambiguation).
 
 3. Interact with the Joule Studio Web Agent and clarify questions to provide additional context and information to provide enough context for creation of the intent.
 
