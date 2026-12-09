@@ -40,9 +40,32 @@ The Intent step consists of AI-driven discovery as well as clarifying questions 
 
 3. Interact with the Joule Studio Web Agent and clarify questions to provide additional context and information to provide enough context for creation of the intent.
 
-   > Note that the below are examples what the Joule Studio Web Agent might ask, there might well be other or additional questions and the questions might have varying choices.
+**AI-Driven Discovery**
 
-    - Which types of product information should Sales Representatives be able to ask about? **Specify**: `Basic Product Details`
+Joule Studio initiates an AI-driven discovery process:
+ 
+- Reference Business Architecture Mapping via SAP Knowledge Graph: Maps the business challenge to SAP's process hierarchy.
+- SAP LeanIX Query: Discovers your SAP landscape (business capabilities, applications, interfaces, IT components, and ongoing initiatives).
+- Fit-Gap Analysis and API Discovery via SAP Knowledge Graph: Identifies relevant SAP APIs and evaluates standard assets versus custom development needs.
+- SAP Domain Models Consultation: Applies SAP-opinionated architecture patterns and best practices.
+
+**Clarifying Questions (Disambiguation)**
+
+Joule Studio captures and validates your business problem through clarifying questions. These questions help define the solution scope and validate the AI's assumptions about your business challenge.
+
+These questions help Joule Studio understand your specific requirements before it begins building. The questions can appear as multiple-choice check boxes or free-text questions. Select or enter the answers that best match your business context, then select Submit Answer. The goal is to give Joule Studio enough context to propose a good solution. While you answer questions, Joule Studio performs the following AI-driven discovery in the background:
+
+- Discovering your landscape context
+- Mapping to SAP's business architecture
+- Identifying relevant APIs from the SAP Knowledge Graph
+- Performing a fit-gap analysis to determine what requires custom development
+- Joule Studio presents the business goals in the chat and asks you to confirm or edit them.
+- When discovery is complete, the results appear in the Intent Analysis Summary in the chat.
+
+
+> Note that the below are examples what the Joule Studio Web Agent might ask, there might well be other or additional questions and the questions might have varying choices.
+
+  - Which types of product information should Sales Representatives be able to ask about? **Specify**: `Basic Product Details`
       <br>
       <br>![](./images/3.ClarifyingQuestions-1.png)
 
@@ -51,6 +74,8 @@ The Intent step consists of AI-driven discovery as well as clarifying questions 
       <br>![](./images/4.ClarifyingQuestions-2.png)
     
     - What does success look like? **Specify**: `Reduce time from to find product info (from 5 mins to under 30 seconds)`
+      <br>
+      <br>![](./images/4.ClarifyingQuestions-2.png)
 
     - Do you have a baseline? **Specify**: `Baseline is 5 mins`
 
@@ -62,11 +87,25 @@ The Intent step consists of AI-driven discovery as well as clarifying questions 
       <br>
       <br>![](./images/9.ClarifyingQuestions-7.png)
 
-6. Interact with the Joule Studio Agent to create the Product Requirements Document
+Details on the Intent Refinement with AI-Driven Discovery can be found [here](https://help.sap.com/docs/joule-studio/joule-studio/intent-refinement-with-ai-driven-discovery).
 
-    - Would you like to proceed to generating the Product Requirements Document (PRD), which will turn this intent into a detailed set of requirements for building the agent? **Specify**: `Yes`
+6. Interact with the Joule Studio Agent to create the Product Requirements Document
+  
+The Requirements step produces a **Product Requirements Document** (PRD) based on validated intent analysis.
+A clear set of requirements ensures that the generated solution addresses your actual business needs. This is your opportunity to verify scope, personas, and success criteria before Joule Studio begins technical design.
+
+The Requirements page displays the generated PRD as a structured document with the following:
+- Header metadata: Title, Date, Owner, and Solution Category (for example, AI Agent).
+- Expandable sections: Each PRD section is collapsible so you can focus on the part you are reviewing.
+- Click to edit: A control at the top of the page lets you open the PRD for editing, so you can refine sections directly.
+
+At the end you will get a **product-requirements-document.md** as artifact of this stage. The single output artifact of this step. Contains the complete requirements specification.
+
+  - Would you like to proceed to generating the Product Requirements Document (PRD), which will turn this intent into a detailed set of requirements for building the agent? **Generate Requirements**
       <br>
       <br>![](./images/10.GeneratePRD.png)
+      <br>
+      <br>![](./images/10.GeneratePRD1.png)
 
     - Does this PRD plan look correct? Shall I proceed with writing the full document? **Specify**: `Confirm - write PRD`
 
@@ -81,9 +120,34 @@ The Intent step consists of AI-driven discovery as well as clarifying questions 
       <br>
       <br>![](./images/13.ExecuteSpec.png)
 
+The **Specification** step translates requirements into an implementation blueprint. While the PRD is the preferred input, the specification can also be generated directly from the intent analysis.
+
+The specification defines exactly how your solution will be built. Reviewing it helps you catch architectural mismatches early, before code generation begins.
+
+The Specification page displays a per-asset specification, with one panel per asset in your solution. For each asset, the page shows a list of expandable steps that cover the work needed to implement that asset. The steps and their content vary by solution type.
+A step number next to each asset (for example, equipment-replacement-agent · 10 steps) indicates how many implementation steps the AI generated.
+To advance from the Requirements step to the Specification step, type Build specification for this project in the Joule chat.
+
+The specification is generated as a folder structure containing multiple files:
+
+- A master specification (specification.md) covering the solution as a whole
+- Guidelines files that the AI follows during code generation: guidelines.md and guidelines-<type>.md (such as guidelines-agent.md).
+- A per-asset folder for each asset, containing:
+    - The asset's own specification.md with a step-by-step task list
+    - An mcp-specs/ directory with JSON schemas for each MCP tool the asset uses
+    - An api-specs/ directory (optional): Downloaded OData/REST API spec files used during code generation
+
+Building and assembling the solution with its artifacts might take some time. So maybe get yourself a coffee!
+
+
 ## Exercise 04.2 Observe the artifacts created and explore the tests generated
 
-After completing these steps you will have learnt more about the agent and mcp server created and the generated automated tests
+After completing these steps you will have learnt more about the agent and mcp server created and the generated automated tests.
+The Testing step validates the solution before production deployment.
+Testing ensures your solution works as expected before it reaches production users. Catching issues here avoids disruptions to your business processes later.
+Joule Studio runs automated tests against the generated code and reports the results on the Testing page; you can also interact with the running agent on the Solution page to confirm it behaves as expected.
+
+
 
 1. Navigate to the Solution Artifacts and Select the agent
     <br>
