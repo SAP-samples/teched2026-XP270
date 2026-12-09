@@ -146,8 +146,10 @@ After completing these steps you will have learnt more about the agent and mcp s
 The Testing step validates the solution before production deployment.
 Testing ensures your solution works as expected before it reaches production users. Catching issues here avoids disruptions to your business processes later.
 Joule Studio runs automated tests against the generated code and reports the results on the Testing page; you can also interact with the running agent on the Solution page to confirm it behaves as expected.
-
-
+Joule Studio automatically creates tests when it generates a solution. These tests check that tool invocations, response formatting, and error handling all work as expected.
+Test results appear in the Testing panel with pass/fail status and run logs. The three categories (Structure / Server / Agent) match what the test runner validates.
+If a test fails, use the Joule chat to ask the AI coding agent to fix failing tests, add tests, or adjust agent behavior. Then re-run Test Solution to confirm the fix.
+Further details on the **Testing** in Joule Studio can be found [here](https://help.sap.com/docs/joule-studio/joule-studio/testing).
 
 1. Navigate to the Solution Artifacts and Select the agent
     <br>
@@ -197,13 +199,15 @@ After completing these steps you will learn how to deploy and understand the sta
       <br>
       <br>![](./images/22.DeploymentHistory.png)  
 
+**Deployment might takes some time. So you might proceed with the next exercises!**
+
 ## Exercise 04.5 Try out your Agent with Joule Studio and Joule Work Conversations
 
 After completing these steps you will learn test your agent as an end user. 
 
 1. Ask the instructor to grant you access to try out your agent
 
-2. Log-off and Log back in with same user `ad161-0XX` and the password that was provided earlier
+2. Log-off and Log back in with same user `AC391473UXX` and the password that was provided earlier
       <br>
       <br>![](./images/SignOut.png)
       <br>
@@ -241,6 +245,6 @@ After completing these steps you will learn how your agent is performing in the 
 
 ## Summary
 
-You've now created a soltion comprising of an agent and mcp server. You now understand the different steps, the lifecycle and are in a position to deploy, run and monitor the solution and agent. 
+You've now created a solution comprising of an agent and mcp servers. You now understand the different steps for building an agent using Joule Studio, the lifecycle and are in a position to deploy, run and monitor the solution and agent. 
 
 Continue to - [Exercise 05 - Explore and monitor your agent in Joule Studio](../ex5/README.md)
