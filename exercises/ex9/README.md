@@ -136,4 +136,4 @@ That completes the hands-on workshop. You have operated an AI agent end to end: 
 
 ## Next
 
-Return to the 👉 [hands-on workshop overview](../../README.md).
+Return to the 👉 [Connect to Joule agents from a third party client](/exercises/ex10/README.md).

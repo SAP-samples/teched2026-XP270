@@ -1,31 +1,32 @@
-# Getting Started - Explore Landscapes
+# Call an Joule Agent from a Third Party Client - Getting Started - Explore Landscapes
 
-In this exercise, you familiarize yourself with the two landscapes used throughout this session — SAP Business AI Platform and Google Cloud — and the story that connects them. Understanding these environments is the foundation for all subsequent exercises.
+Understanding these environments is the foundation for all subsequent exercises.
 
 ## Overview
 
 After completing these steps you will have:
+
 - An overview of the Business AI Platform and the components relevant to this session (SAP's Agent Gateway, SAP Cloud Identity Services, and the already-deployed Joule agent)
-- An overview of the Google Cloud landscape (Gemini Enterprise, Agent Platform)
-- Understood the end-to-end architecture: how a Gemini agent will eventually call through SAP's Agent Gateway to a Joule agent
+- Understood the end-to-end architecture: how a a thrid party client will eventually call through SAP's Agent Gateway to a Joule agent
 
 ## Clone this Repository
 
 The exercises use Bruno API collections and configuration files from this repository. Clone it to your local machine before proceeding.
 
-1. Open a Terminal or the Command Prompt and run:
+1. Open a Terminal or the Powershell and run:
 
 ```bash
-git clone https://github.com/SAP-samples/teched2026-XP268.git
-cd teched2026-XP268
+git clone https://github.com/SAP-samples/teched2026-XP270.git
+git switch dsag_ai_days
+cd teched2026-XP270
 ```
 <br>![](./images/cmd-1.png)
 
-2. You will point the Bruno API client at this repository's collection in Exercise 2, and run CLI commands from this directory in Exercise 3 — so keep the terminal handy.
+2. You will point the Bruno API client at this repository's collection in Exercise 11 — so keep the terminal handy.
 
 3. Get your logins and variables
 
-- Open the cloned `teched2026-XP268` repository folder (note the location in Terminal) and extract the archive `xp268.zip` by right-clicking and selecting `Extract All...`
+- Open the cloned `teched2026-XP270` (and switch to `dsa_ai_days`-branch ) repository folder (note the location in Terminal) and extract the archive `resources.zip` by right-clicking and selecting `Extract All...`
 ![](./images/extract-parameters-1.png)
 - Continue with `Extract`
 ![](./images/extract-parameters-2.png)
@@ -62,4 +63,4 @@ Before diving into the hands-on steps, familiarize yourself with the reference a
 
 You now have a clear picture of the end-to-end architecture and the key components you will work with.
 
-Continue to - [Exercise 2 - Call the Joule Agent via SAP's Agent Gateway](../ex2/README.md)
+Continue to - [Exercise 11 - Call the Joule Agent via SAP's Agent Gateway](../ex11/README.md)

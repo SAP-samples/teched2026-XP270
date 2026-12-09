@@ -1,4 +1,4 @@
-# Exercise 2 - Call the Joule Agent via SAP's Agent Gateway
+# Exercise 11 - Call the Joule Agent via SAP's Agent Gateway
 
 In this exercise you call a Joule agent through SAP's Agent Gateway. The setup in SAP for Me and SAP Cloud Identity Services was **completed in advance on your behalf** — you cannot perform it live in the workshop, but you will **read through** what was configured so you understand the trust chain. You then discover the callable agent via [Agent Resource Discovery (ARD)](https://agenticresourcediscovery.org/) and invoke it with the [Bruno API client](https://www.usebruno.com/).
 
@@ -7,7 +7,7 @@ The sub-steps:
 - **2.3** — *discover*: use ARD to find which agents are callable and read the identifiers you need.
 - **2.4** — *call*: invoke the agent end-to-end in Bruno.
 
-## Exercise 2.1 - SAP for Me: Creating an Agent Gateway Consumer System
+## Exercise 11.1 - SAP for Me: Creating an Agent Gateway Consumer System
 
 > **Read-through only.** The steps below were already performed in advance for your workshop tenant — you are not expected (and will not have the access) to do them live. Read them to understand how the external agent's identity was established. The full procedure is documented in the official SAP Help tutorial: [Creating an Agent Gateway Consumer System](https://help.sap.com/docs/CROSS_DOMAIN_AGENTS/4d8be6737cf24797bf753cbcc6e2288f/f6f218644e704192b3a9b7af0f5794b4.html).
 
@@ -84,13 +84,13 @@ Three formations must be assigned in order. Each formation produces a configurat
 ![](./images//sap4me-13.jpg)
 ![](./images//sap4me-14.jpg)
 
-## Exercise 2.2 - SAP Cloud Identity Services: Configure the Agent Gateway Consumer
+## Exercise 11.2 - SAP Cloud Identity Services: Configure the Agent Gateway Consumer
 
 > **Read-through only.** As with 2.1, this configuration was done in advance. The resulting **Client ID** and **Client Secret** are **provided to you** for the workshop — you will not generate them live. Read through to understand where these credentials come from and how the Agent Gateway trusts your Agent Gateway Consumer. Reference documentation: [Configuring Client Credentials-Based Access for Third-Party Agents](https://help.sap.com/docs/CROSS_DOMAIN_AGENTS/4d8be6737cf24797bf753cbcc6e2288f/72cdc81ab3c648268dda8a16ad547453.html?ai=true).
 
 When the Agent Gateway Consumer system was included in the **Integration with SAP Cloud Identity Services** formation, a single-tenant OIDC application named `XP268-AGW-Consumer` was created in SAP Cloud Identity Services. That application carries the client credentials used to obtain tokens.
 
-1. In SAP Cloud Identity Services, the Agent Gateway Consumer application named `XP268-AGW-Consumer` is selected. Under **Client Authentication** → **Secrets**, a secret is added.
+1. In SAP Cloud Identity Services, the Agent Gateway Consumer application named `XP270-AGW-Consumer` is selected. Under **Client Authentication** → **Secrets**, a secret is added.
 ![](./images//sci-1.png)
 
 2. The secret is added with the API access settings **Application** and **OpenID**.
@@ -103,13 +103,13 @@ When the Agent Gateway Consumer system was included in the **Integration with SA
 
 ![](./images//sci-4.png)
 
-## Exercise 2.3 - Discover the Agent via ARD
+## Exercise 11.3 - Discover the Agent via ARD
 
 Before you can call an agent, you need to know **which** agents are reachable through the Agent Gateway and **which of them are callable**. SAP's Agent Gateway exposes an **Agent Resource Discovery (ARD)** document for exactly this: a catalogue of the agents behind the gateway, each with its identifier, agent-card URL, and metadata. The ARD document is the high-level overview; the **agent card** of the callable agent then gives you the specific details — including the A2A endpoint you need to invoke it.
 
 You run discovery with the provided Bruno collection, starting from the same OAuth token flow you will reuse to invoke the agent.
 
-1. Open Bruno (discard the welcome screen if it pops up) and open the provided collection from [`exercises/ex2/bruno/`](./bruno/) (if not already imported). 
+1. Open Bruno (discard the welcome screen if it pops up) and open the provided collection from [`exercises/ex11/bruno/`](./bruno/) (if not already imported). 
 <br>![](./images//bruno-5.png)
 Select the folder [`exercises/ex2/bruno/`](./bruno/)
 
@@ -121,8 +121,8 @@ Select the folder [`exercises/ex2/bruno/`](./bruno/)
 
 Add or adjust the following entries:
    - `ias_host` — your SAP Cloud Identity Services tenant URL
-   - `client_id` and `client_secret` — the credentials handed to you in [Exercise 2.2](./README.md#exercise-22---sap-cloud-identity-services-configure-the-agent-gateway-consumer)
-   - `username` and `password` — your SAP Cloud Identity Services user credentials
+   - `client_id` and `client_secret` — the credentials handed to you through the password protected zip file
+   - `username` and `password` — your SAP Cloud Identity Services user credentials (user XP270-XYZ)
    - `agent_gateway_host` — your Agent Gateway endpoint
 
 > **Note** Windows shows a "send" button on Bruno to send a request while Mac shows only an arrow.
@@ -202,7 +202,7 @@ Use `$.entries[?(@.displayName == 'Billing Orchestration Agent')]` to show the e
    This is the endpoint you invoke in Exercise 2.4.
 <br>![](./images//bruno-16.png)
 
-## Exercise 2.4 - Invoke the SAP Agent with Bruno
+## Exercise 11.4 - Invoke the SAP Agent with Bruno
 
 With `joule_agent_a2a_server_url` read from the agent card in discovery, you now call the agent end-to-end. After completing these steps you will have successfully called the Joule agent through SAP's Agent Gateway using the Agent Gateway Consumer.
 
@@ -219,4 +219,6 @@ With `joule_agent_a2a_server_url` read from the agent card in discovery, you now
 
 You've now read through the Agent Gateway Consumer setup in SAP for Me and SAP Cloud Identity Services, discovered the callable agent via ARD, and successfully called the Joule agent through SAP's Agent Gateway.
 
-Continue to - [Exercise 3 - Configure Connection from Gemini Enterprise](../ex3/README.md)
+## Next
+
+Return to the 👉 [hands-on workshop overview](../../README.md).

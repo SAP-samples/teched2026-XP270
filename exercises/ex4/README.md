@@ -245,6 +245,14 @@ After completing these steps you will learn how your agent is performing in the 
 
 ## Summary
 
-You've now created a solution comprising of an agent and mcp servers. You now understand the different steps for building an agent using Joule Studio, the lifecycle and are in a position to deploy, run and monitor the solution and agent. 
+You've now created a solution comprising of an agent and mcp servers. You now understand the different steps for building an agent using Joule Studio, the lifecycle and are in a position to deploy, run and monitor the solution and agent.
+
+## Developing with Joule Studio CLI
+
+As an alternative to develop agents using Joule Studio Web UI, you can also leverage local pro code tooling for the tasks.
+As a professional developer, you can build Joule Studio solutions from your local and preferred IDE instead of the web UI. You gain full control over your code, file structure, and CI/CD integration while following the same intent-based development process.
+
+The Pro-Code setup and Pro-Code workflow is described in detail [here](https://help.sap.com/docs/joule-studio/joule-studio/pro-code-setup).
+A hands-on exercise in order to explore the pro-code flow is available as GitHub repo [AD263 — Build a Supplier Disruption Response Agent on SAP S/4HANA](https://github.com/SAP-samples/teched2026-AD263)
 
 Continue to - [Exercise 05 - Explore and monitor your agent in Joule Studio](../ex5/README.md)
