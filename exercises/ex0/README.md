@@ -14,19 +14,30 @@ At the end of this exercise, you'll have successfully logged in to the systems y
 > | System | URL | Credentials |
 > | ---- | ---- | ---- |
 > | Joule Work + Joule Studio (ex1-5)| [https://747238487.eu10.sapdas.cloud.sap/new/conversations](https://747238487.eu10.sapdas.cloud.sap/new/conversations) | User `AC391473UXX` (your participant number) |
-> | SAP S/4HANA Cloud Public Edition (ex6-11)| [https://my427029.s4hana.cloud.sap/](https://my427029.s4hana.cloud.sap/) | User `AC391473UXX` (your participant number)|
-> | Joule Studio (ex6-11)| https://url.sap/fc8j65 | User `XP270-0NN` (your participant number) |
-> | SAP AI Agent Hub (SAP LeanIX) | https://url.sap/9rm72k | User `XP270-0NN` (your participant number) |
-> | SAP Cloud Identity Services | N/A | Presenter demo — no login required |
-> | SAP Cloud ALM | https://url.sap/a3ml53 | User `XP270-0NN` (your participant number) |
-> | SAP Signavio | https://url.sap/p851or | User `XP270-0NN` (your participant number) |
+> | SAP S/4HANA Cloud Public Edition (ex1-5)| [https://my427029.s4hana.cloud.sap/](https://my427029.s4hana.cloud.sap/) | User `AC391473UXX` (your participant number)|
+> | Joule Studio (ex6-11)| https://url.sap/fc8j65 | User `XP270-NNN` (your participant number) |
+> | SAP AI Agent Hub (SAP LeanIX) | https://url.sap/9rm72k | User `XP270-NNN` (your participant number) |
+> | SAP Cloud Identity Services (ex7) | N/A | Presenter demo — no login required |
+> | SAP Cloud Identity Services via Bruno (ex10-11) | https://teched02.accounts.cloud.sap | User `XP270-NNN` (your participant number) + client ID and client secret from `resources.zip` |
+> | SAP Cloud ALM | https://url.sap/a3ml53 | User `XP270-NNN` (your participant number) |
+> | SAP Signavio | https://url.sap/p851or | User `XP270-NNN` (your participant number) |
 
 
 ## Your participant number
 
 Every participant has their own Joule Work, Joule Studio user and their own copy of the finance agent so you can work without affecting anyone else.
 
-👉 Note your **participant number** — it is the two-digit suffix of your Joule Studio user, in the form `XP270-0NN` (for example, `XP270-007`, where your number is `07`). You will reuse this number throughout the session to log in to the different systems.
+You get two users:
+
+- `AC391473UXX` for exercises 1 to 5, where `XX` is your two-digit participant number (`01` to `50`).
+- `XP270-NNN` for exercises 6 to 11.
+
+👉 Note both users. Use this table to find your `XP270-NNN` user:
+
+| Your user for exercises 1 to 5 | Your user for exercises 6 to 11 | Example |
+| ---- | ---- | ---- |
+| `AC391473U01` to `AC391473U40` | `XP270-001` to `XP270-040` (same number) | `AC391473U07` → `XP270-007` |
+| `AC391473U41` to `AC391473U50` | `XP270-101` to `XP270-110` | `AC391473U41` → `XP270-101`, `AC391473U50` → `XP270-110` |
 
 ## The systems you will use
 
@@ -45,7 +56,7 @@ Take two minutes to understand what each system is for before we start.
 
 ### Joule Studio
 
-👉 Open **Joule Studio** and sign in with your `XP270-0NN` user. You should land in Joule Work, with Joule Studio reachable from the main navigation.
+👉 Open **Joule Studio** and sign in with your `XP270-NNN` user. You should land in Joule Work, with Joule Studio reachable from the main navigation.
 
 ![Joule Studio home in Joule Work](images/00_joule-studio-home.png)
 
@@ -55,7 +66,7 @@ Take two minutes to understand what each system is for before we start.
 
 ### SAP AI Agent Hub
 
-👉 In a new tab, open the **SAP LeanIX** and sign in with the shared workspace credentials. From the SAP LeanIX home, open **SAP AI Agent Hub** — this is where Exercises 3 takes place.
+👉 In a new tab, open **SAP LeanIX** and sign in with your `XP270-NNN` user. From the SAP LeanIX home, open **SAP AI Agent Hub** — this is where Exercises 3 takes place.
 
 > [!NOTE]
 >
@@ -65,7 +76,7 @@ Take two minutes to understand what each system is for before we start.
 
 ### SAP Cloud ALM
 
-👉 In a new tab, open **SAP Cloud ALM** and sign in with the shared workspace credentials. From the SAP Cloud ALM home, navigate to the **Operations** tab. You'll find here the **AI Agent Monitoring** tile — this is where Exercises 5 take place.
+👉 In a new tab, open **SAP Cloud ALM** and sign in with your `XP270-NNN` user. From the SAP Cloud ALM home, navigate to the **Operations** tab. You'll find here the **AI Agent Monitoring** tile — this is where Exercises 5 take place.
 
 ![SAP Cloud ALM Operations tab](images/00_cloud-alm-operations-tab.png)
 

@@ -2,6 +2,14 @@
 
 In this exercise, we will create a solution that would consist of an agent and MCP servers that would interact with SAP S/4HANA Cloud Public Edition to retrieve information on products. The solution would then be tested, deployed & monitored. You will also interact with the agent that you created in Joule Work Conversations.
 
+> [!IMPORTANT]
+> ***System details and credentials for this exercise 🔐*** <br/><br/>
+> The table below shows the system you will use in this exercise. Refer to [Exercise 00](../ex0/README.md) for the full credentials list.
+>
+> | System | URL | Credentials |
+> | ---- | ---- | ---- |
+> | Joule Work + Joule Studio | [https://747238487.eu10.sapdas.cloud.sap/new/conversations](https://747238487.eu10.sapdas.cloud.sap/new/conversations) | User `AC391473UXX` (your participant number) |
+
 ## Exercise 04.1 Create a solution via Joule Studio
 
 After completing these steps you would have created a solution that consists of an agent and MCP servers that would interact with an SAP S/4HANA Cloud Public Edition system to retrieve information on products.

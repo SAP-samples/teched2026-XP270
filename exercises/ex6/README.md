@@ -10,14 +10,14 @@ At the end of this exercise, you'll be familiar with the agent information avail
 >
 > | System | URL | Credentials |
 > | ---- | ---- | ---- |
-> | SAP AI Agent Hub (SAP LeanIX) | https://url.sap/9rm72k | User `XP270-0NN` (your participant number) |
+> | SAP AI Agent Hub (SAP LeanIX) | https://url.sap/9rm72k | User `XP270-NNN` (your participant number) |
 
 ## Background
 
 The AI Agent Hub automatically discovers agents from connected systems: standard SAP agents, custom agents deployed on Joule Studio, and third-party agents from platforms such as Microsoft Entra ID, Google Cloud, and Amazon Bedrock. Whatever its origin, every agent goes through the same review-and-approve process before it enters the governed inventory. The Joule Studio finance agent has been discovered and is waiting for you.
 
 > [!NOTE]
-> Everyone shares one SAP LeanIX workspace, so use your participant number (`XP270-0NN`) to find the agent throughout this exercise.
+> Everyone shares one SAP LeanIX workspace, so use your participant number (`XP270-NNN`) to find the agent throughout this exercise.
 
 ## Step 1 — Orient yourself in the AI Agent Hub
 

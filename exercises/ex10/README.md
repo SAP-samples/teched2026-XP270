@@ -9,6 +9,10 @@ After completing these steps you will have:
 - An overview of the SAP Business AI Platform and the components relevant to this session (the Agent Gateway, SAP Cloud Identity Services, and the already-deployed Joule agent)
 - Understood the end-to-end architecture: how a third-party client will eventually call through the Agent Gateway to a Joule agent
 
+> [!IMPORTANT]
+> ***System details and credentials for this exercise 🔐*** <br/><br/>
+> This exercise needs no system login. You only need the password for `resources.zip`, which your session speakers will give you. Refer to [Exercise 00](../ex0/README.md) for the full credentials list.
+
 ## Prerequisites
 
 Make sure the following tools are installed on your machine:

@@ -7,6 +7,15 @@ The sub-steps:
 - **11.3** — *discover*: use ARD to find which agents are callable and read the identifiers you need.
 - **11.4** — *call*: invoke the agent end-to-end in Bruno.
 
+> [!IMPORTANT]
+> ***System details and credentials for this exercise 🔐*** <br/><br/>
+> The table below shows the systems you will use in this exercise. Refer to [Exercise 00](../ex0/README.md) for the full credentials list.
+>
+> | System | URL | Credentials |
+> | ---- | ---- | ---- |
+> | SAP Cloud Identity Services (token endpoint) | https://teched02.accounts.cloud.sap | User `XP270-NNN` (your participant number) + client ID and client secret from `resources.zip` |
+> | Agent Gateway | https://eu10.access.sapdas.cloud.sap | Token from the Bruno requests **(1)** and **(2)** |
+
 ## Exercise 11.1 - SAP for Me: Creating an Agent Gateway Consumer System
 
 > **Read-through only.** The steps below were already performed in advance for your workshop tenant — you are not expected (and will not have the access) to do them live. Read them to understand how the external agent's identity was established. The full procedure is documented in the official SAP Help tutorial: [Creating an Agent Gateway Consumer System](https://help.sap.com/docs/CROSS_DOMAIN_AGENTS/4d8be6737cf24797bf753cbcc6e2288f/f6f218644e704192b3a9b7af0f5794b4.html).
@@ -120,7 +129,7 @@ Configure the environment variables:
 Add or adjust the following entries:
    - `ias_host` — your SAP Cloud Identity Services tenant URL
    - `client_id` and `client_secret` — the credentials handed to you through the password protected zip file
-   - `username` and `password` — your SAP Cloud Identity Services user credentials (user XP270-XYZ)
+   - `username` and `password` — your SAP Cloud Identity Services user credentials (user `XP270-NNN`)
    - `agent_gateway_host` — your Agent Gateway endpoint
 
 > **Note** Windows shows a "send" button on Bruno to send a request while Mac shows only an arrow.

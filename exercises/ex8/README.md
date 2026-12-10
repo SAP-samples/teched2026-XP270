@@ -11,7 +11,7 @@ At the end of this exercise, you'll have an understanding of how agent telemetry
 >
 > | System | URL | Credentials |
 > | ---- | ---- | ---- |
-> | SAP Cloud ALM | https://url.sap/a3ml53 | User `XP270-0NN` (your participant number) |
+> | SAP Cloud ALM | https://url.sap/a3ml53 | User `XP270-NNN` (your participant number) |
 
 ## How telemetry gets to SAP Cloud ALM
 
@@ -29,7 +29,7 @@ Session telemetry from SAP-managed agents flows automatically into **SAP Cloud A
 
 **AI Agent Monitoring** is a unified observability solution that provides end-to-end visibility into the full lifecycle of AI agent execution. It brings together real-time session health tracking, distributed session tracing, performance analytics into a single operational view—covering everything from LLM calls and tool invocations, across every AI agent deployed in your tenant.
 
-👉 Open **SAP Cloud ALM** and sign in with the shared workspace credentials. From the SAP Cloud ALM home, navigate to the **Operations** tab. You'll find here the **AI Agent Monitoring** tile
+👉 Open **SAP Cloud ALM** and sign in with your `XP270-NNN` user. From the SAP Cloud ALM home, navigate to the **Operations** tab. You'll find here the **AI Agent Monitoring** tile
 
 ![AI Agent Monitoring in SAP Cloud ALM](../ex0/images/00_cloud-alm-operations-tab.png)
 

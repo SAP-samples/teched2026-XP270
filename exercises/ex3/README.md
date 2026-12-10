@@ -6,6 +6,14 @@ Here you find details on the solution artifacts of an agent: [Agents Solution Ar
 
 As a developer, you use observability primarily in two situations: to validate that a change did not introduce a regression, and to investigate the root cause of a specific failure. Day-to-day production health monitoring and handling user support requests are typically the responsibility of different teams, for example, operations. When the operations team encounters a failing run they cannot resolve, they share the trace ID with you, the developer. You then use the Traces view to investigate.
 
+> [!IMPORTANT]
+> ***System details and credentials for this exercise 🔐*** <br/><br/>
+> The table below shows the system you will use in this exercise. Refer to [Exercise 00](../ex0/README.md) for the full credentials list.
+>
+> | System | URL | Credentials |
+> | ---- | ---- | ---- |
+> | Joule Work + Joule Studio | [https://747238487.eu10.sapdas.cloud.sap/new/conversations](https://747238487.eu10.sapdas.cloud.sap/new/conversations) | User `AC391473UXX` (your participant number) |
+
 ## Exercise 03.1 Solution Status
 
 After completing these steps you will learn how to understand if the solution and comprising agent is running, deployment history and if invocations have been successful.

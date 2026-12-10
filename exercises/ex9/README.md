@@ -10,7 +10,7 @@ At the end of this exercise, you'll have an understanding of how SAP Signavio mi
 >
 > | System | URL | Credentials |
 > | ---- | ---- | ---- |
-> | SAP Signavio | https://url.sap/p851or | User `XP270-0NN` (your participant number) |
+> | SAP Signavio | https://url.sap/p851or | User `XP270-NNN` (your participant number) |
 
 ## Agent Mining
 

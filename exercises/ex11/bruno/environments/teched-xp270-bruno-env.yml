@@ -7,7 +7,7 @@ variables:
   - secret: true
     name: client_secret
   - name: username
-    value: xp270-XXX
+    value: XP270-NNN
   - secret: true
     name: password
   - name: agent_gateway_resource

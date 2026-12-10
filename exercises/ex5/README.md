@@ -10,7 +10,7 @@ At the end of this exercise, you'll have successfully explored the finance agent
 >
 > | System | URL | Credentials |
 > | ---- | ---- | ---- |
-> | Joule Studio | https://url.sap/fc8j65 | User `XP270-0NN` (your participant number) |
+> | Joule Studio | https://url.sap/fc8j65 | User `XP270-NNN` (your participant number) |
 
 ## Step 0 - Understand the agent
 

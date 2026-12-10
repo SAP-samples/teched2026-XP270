@@ -24,7 +24,7 @@
     },
     {
       "name": "username",
-      "value": "xp270-XXX",
+      "value": "XP270-NNN",
       "type": "text",
       "enabled": true,
       "secret": false

@@ -4,6 +4,14 @@ In this exercise, you will learn how to interact with agents via Joule Work and 
 
 Joule Work is SAP's AI-powered engagement layer — the product through which users interact with Joule Assistants and Joule Agents across the SAP portfolio and third-party applications. Joule Work is delivered exclusively through the SAP-managed provisioning model, where SAP provisions and operates the full underlying stack and customers manage their landscape through a self-service experience in SAP for Me.
 
+> [!IMPORTANT]
+> ***System details and credentials for this exercise 🔐*** <br/><br/>
+> The table below shows the system you will use in this exercise. Refer to [Exercise 00](../ex0/README.md) for the full credentials list.
+>
+> | System | URL | Credentials |
+> | ---- | ---- | ---- |
+> | Joule Work + Joule Studio | [https://747238487.eu10.sapdas.cloud.sap/new/conversations](https://747238487.eu10.sapdas.cloud.sap/new/conversations) | User `AC391473UXX` (your participant number) |
+
 ## Architecture Joule Work
 
 The architecture of **Joule Work** consists of two parts: the SAP Business AI Platform, a fully SAP-managed, multi-tenant foundation provisioned and operated by SAP, and the Joule AI solution layer — SAP's portfolio-wide AI capability that delivers intent-driven, end-to-end business process automation across SAP and non-SAP systems. Together they provide everything needed to build and run the Autonomous Enterprise, from the engagement layer and development environment to governed connectivity, grounded data, and enterprise-wide observability.
@@ -12,13 +20,13 @@ The architecture of **Joule Work** consists of two parts: the SAP Business AI Pl
 
 More details on the reference architecture of **Joule Work** can be found [here on SAP Architecture Center](https://architecture.learning.sap.com/docs/ref-arch/bc7811)
 
-# Exercise 2.1 - Invoke Feedback Classifier Agent by interacting with Joule Work
+# Exercise 2.1 - Invoke the sentiment-classifier-agent by interacting with Joule Work
 
 1. Using a browser (preferably Google Chrome) launch Joule Work: [https://747238487.eu10.sapdas.cloud.sap/new/conversations](https://747238487.eu10.sapdas.cloud.sap/new/conversations) with user **AC391473UXX** and the password provided by the instructor. XX is a placeholder for a number that the instructor assigned to you.
 
 2. Select Joule Work > Conversations > **+ New** and start a new Conversation. You will find the Conversations button in the left side pane.
 
-3. In a new conversation ask Joule to classify sentiment using an existing agent`use @sentiment-classifier-agent to classify sentiment "The latest application update causes the system to crash every time I open the reports tab. This bug is severely disrupting our daily workflow."`
+3. In a new conversation ask Joule to classify sentiment using an existing agent: `use @sentiment-classifier-agent to classify sentiment "The latest application update causes the system to crash every time I open the reports tab. This bug is severely disrupting our daily workflow."`
 
 > This agent has been deployed upfront to this tenant.
 
@@ -56,11 +64,11 @@ Use **agentic thinking** mode when you need to:
 
 *The actual response and details might vary due to changes on the service.*
 
-# Exercise 2.2 - Invoke a product agent by interacting with Joule Work
+# Exercise 2.2 - Invoke the product-master-data-agent-soucd by interacting with Joule Work
 
 1. Start a new Conversation by selecting Joule Work > Conversations > **+ New** and start a new Conversation
 
-2. In a new conversation ask Joule to list products using Product Information Agent `use @product-master-data-agent-soucd to list available products`
+2. In a new conversation ask Joule to list products using the product-master-data-agent-soucd: `use @product-master-data-agent-soucd to list available products`
    <br>
    <br>![](./images/5.listProducts.png)
 
