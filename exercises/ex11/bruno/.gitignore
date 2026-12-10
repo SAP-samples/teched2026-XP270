@@ -1,6 +1,6 @@
 # Secrets
 .env*
-teched-xp268-bruno-env-validation.yml
+*-bruno-env-validation.yml
 ard-sample.json
 
 # Dependencies

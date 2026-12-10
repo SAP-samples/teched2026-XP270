@@ -3,9 +3,9 @@
 In this exercise you call a Joule agent through SAP's Agent Gateway. The setup in SAP for Me and SAP Cloud Identity Services was **completed in advance on your behalf** — you cannot perform it live in the workshop, but you will **read through** what was configured so you understand the trust chain. You then discover the callable agent via [Agent Resource Discovery (ARD)](https://agenticresourcediscovery.org/) and invoke it with the [Bruno API client](https://www.usebruno.com/).
 
 The sub-steps:
-- **2.1 & 2.2** — *read-through*: understand the Agent Gateway Consumer and the SAP Cloud Identity Services OIDC application that were created for you.
-- **2.3** — *discover*: use ARD to find which agents are callable and read the identifiers you need.
-- **2.4** — *call*: invoke the agent end-to-end in Bruno.
+- **11.1 & 11.2** — *read-through*: understand the Agent Gateway Consumer and the SAP Cloud Identity Services OIDC application that were created for you.
+- **11.3** — *discover*: use ARD to find which agents are callable and read the identifiers you need.
+- **11.4** — *call*: invoke the agent end-to-end in Bruno.
 
 ## Exercise 11.1 - SAP for Me: Creating an Agent Gateway Consumer System
 
@@ -28,8 +28,8 @@ An agent gateway consumer system in SAP for Me represents the external agent tha
    | **System Type** | Agent Gateway Consumer |
    | **Resource URL** | leave blank |
    | **JWKS Endpoint URL** | leave blank |
-   | **Name** | `XP268-AGW-Consumer` |
-   | **Application Identifier** | e.g. `xp268` |
+   | **Name** | `XP270-AGW-Consumer` |
+   | **Application Identifier** | e.g. `xp270` |
 
 ![](./images//sap4me-2.jpg)
 ![](./images//sap4me-3.jpg)
@@ -44,11 +44,9 @@ Three formations must be assigned in order. Each formation produces a configurat
 
 **Formation 1: Integration with SAP Cloud Identity Services**
 
-![](./images//sap4me-7.jpg)
-
 1. Navigate to the **Formations** tab.
 2. Find the formation of type **Integration with SAP Cloud Identity Services**. Click **Include Systems**.
-3. Select your `Gemini Enterprise Agent Gateway Consumer` system and click **Next Step**.
+3. Select your `XP270-AGW-Consumer` system and click **Next Step**.
 4. Review the selected system and click **Include**.
 
 > **Result:** A single-tenant OIDC application representing your system is created in SAP Cloud Identity Services, establishing the agent's identity.
@@ -61,19 +59,19 @@ Three formations must be assigned in order. Each formation produces a configurat
 
 1. Click **Create Formation**.
 2. Enter a **Formation Name** (e.g. `Agent Gateway for Third Party`), set **Formation Type** to **Integration with Agent Gateway for Third Party**, and click **Next Step**.
-3. Select the **Agent Gateway** system, **SAP Cloud Identity** system and your `Gemini Enterprise Agent Gateway Consumer` system (System Type: Agent Gateway Consumer) and click **Next Step**.
+3. Select the **Agent Gateway** system, **SAP Cloud Identity** system and your `XP270-AGW-Consumer` system (System Type: Agent Gateway Consumer) and click **Next Step**.
 4. Review and **Create**.
 
 > **Result:** The dependency between the agent's identity and the agent gateway is established, enabling your system to call SAP agents through the agent gateway.
 
-![](./images//sap4me-5.jpg)
-![](./images//sap4me-6.jpg)
+![](./images//sap4me-5.png)
+![](./images//sap4me-6.png)
 
 **Formation 3: Integration with Agent Gateway Consumer**
 
 1. Click **Create Formation**.
-2. Enter a **Formation Name** (e.g. `Gemini Enterprise Agent Gateway Consumer`), set **Formation Type** to **Integration with Agent Gateway Consumer**, and click **Next Step**.
-3. Select the **Agent Gateway** system and your `Gemini Enterprise Agent Gateway Consumer` system (System Type: Agent Gateway Consumer).
+2. Enter a **Formation Name** (e.g. `XP270 Agent Gateway Consumer`), set **Formation Type** to **Integration with Agent Gateway Consumer**, and click **Next Step**.
+3. Select the **Agent Gateway** system and your `XP270-AGW-Consumer` system (System Type: Agent Gateway Consumer).
 4. Select the SAP agents and/or assistants you want your system to be able to invoke.
 5. Click **Next Step**, review and **Create**.
 
@@ -86,9 +84,9 @@ Three formations must be assigned in order. Each formation produces a configurat
 
 ## Exercise 11.2 - SAP Cloud Identity Services: Configure the Agent Gateway Consumer
 
-> **Read-through only.** As with 2.1, this configuration was done in advance. The resulting **Client ID** and **Client Secret** are **provided to you** for the workshop — you will not generate them live. Read through to understand where these credentials come from and how the Agent Gateway trusts your Agent Gateway Consumer. Reference documentation: [Configuring Client Credentials-Based Access for Third-Party Agents](https://help.sap.com/docs/CROSS_DOMAIN_AGENTS/4d8be6737cf24797bf753cbcc6e2288f/72cdc81ab3c648268dda8a16ad547453.html?ai=true).
+> **Read-through only.** As with 11.1, this configuration was done in advance. The resulting **Client ID** and **Client Secret** are **provided to you** for the workshop — you will not generate them live. Read through to understand where these credentials come from and how the Agent Gateway trusts your Agent Gateway Consumer. Reference documentation: [Configuring Client Credentials-Based Access for Third-Party Agents](https://help.sap.com/docs/CROSS_DOMAIN_AGENTS/4d8be6737cf24797bf753cbcc6e2288f/72cdc81ab3c648268dda8a16ad547453.html?ai=true).
 
-When the Agent Gateway Consumer system was included in the **Integration with SAP Cloud Identity Services** formation, a single-tenant OIDC application named `XP268-AGW-Consumer` was created in SAP Cloud Identity Services. That application carries the client credentials used to obtain tokens.
+When the Agent Gateway Consumer system was included in the **Integration with SAP Cloud Identity Services** formation, a single-tenant OIDC application named `XP270-AGW-Consumer` was created in SAP Cloud Identity Services. That application carries the client credentials used to obtain tokens.
 
 1. In SAP Cloud Identity Services, the Agent Gateway Consumer application named `XP270-AGW-Consumer` is selected. Under **Client Authentication** → **Secrets**, a secret is added.
 ![](./images//sci-1.png)
@@ -99,7 +97,7 @@ When the Agent Gateway Consumer system was included in the **Integration with SA
 3. The **Client ID** and **Client Secret** are captured here. In the workshop these values are **handed to you** — the secret is only shown once at creation time and cannot be retrieved again afterwards.
 ![](./images//sci-3.png)
 
-4. Under **Dependencies**, you can see the trust relationship to the **Agent Gateway** (API name: **external**) that was established by Formation 2. This dependency is what allows your application to request a token scoped to the Agent Gateway resource (`urn:sap:identity:application:provider:name:agent-gateway`) during the token exchange — which you will do in Exercise 2.4.
+4. Under **Dependencies**, you can see the trust relationship to the **Agent Gateway** (API name: **external**) that was established by Formation 2. This dependency is what allows your application to request a token scoped to the Agent Gateway resource (`urn:sap:identity:application:provider:name:agent-gateway`) during the token exchange — which you will do in Exercise 11.4.
 
 ![](./images//sci-4.png)
 
@@ -199,14 +197,14 @@ Use `$.entries[?(@.displayName == 'Billing Orchestration Agent')]` to show the e
 9. In the agent-card response, locate the agent's A2A endpoint — the top-level `url` field of the agent card — and set it on the Bruno environment:
    - `joule_agent_a2a_server_url` ← the agent card's `url` field (the JSON-RPC endpoint, e.g. `<agent_gateway_host>/v1/a2a/<ordId>/<tenant>/jsonrpc`)
 
-   This is the endpoint you invoke in Exercise 2.4.
+   This is the endpoint you invoke in Exercise 11.4.
 <br>![](./images//bruno-16.png)
 
 ## Exercise 11.4 - Invoke the SAP Agent with Bruno
 
 With `joule_agent_a2a_server_url` read from the agent card in discovery, you now call the agent end-to-end. After completing these steps you will have successfully called the Joule agent through SAP's Agent Gateway using the Agent Gateway Consumer.
 
-1. Make sure the environment variables from Exercise 2.3 are configured, including `joule_agent_a2a_server_url` read from the agent card.
+1. Make sure the environment variables from Exercise 11.3 are configured, including `joule_agent_a2a_server_url` read from the agent card.
 
 2. If your `agent_gateway_token` has expired, re-run **(1) Fetch User Token** and **(2) Exchange User Token** to refresh it.
 

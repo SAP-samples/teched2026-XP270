@@ -33,13 +33,13 @@ git branch --show-current
 
 3. Get your logins and variables
 
-- Open the cloned `teched2026-XP270` (and switch to `dsa_ai_days`-branch ) repository folder (note the location in Terminal) and extract the archive `resources.zip` by right-clicking and selecting `Extract All...`
+- Open the cloned `teched2026-XP270` (and switch to `dsag_ai_days`-branch ) repository folder (note the location in Terminal) and extract the archive `resources.zip` by right-clicking and selecting `Extract All...`
 ![](./images/extract-parameters-1.png)
 - Continue with `Extract`
 ![](./images/extract-parameters-2.png)
 - You will be prompted for a password, which you get from your session speakers - enter it and click `OK`
 ![](./images/extract-parameters-3.png)
-- Open the extracted file `xp268.txt`
+- Open the extracted file `dsag-ki.txt`
 ![](./images/extract-parameters-4.png)
 - Choose Visual Studio Code
 ![](./images/extract-parameters-5.png)

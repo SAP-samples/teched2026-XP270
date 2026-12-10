@@ -12,6 +12,7 @@ At the end of this exercise, you'll have successfully logged in to the systems y
 > These are the systems you will use. They are listed **once, here** — later exercises refer to them by name. Your trainer will share the actual URLs and credentials at the start of the session; wherever you see a `<PLACEHOLDER>` below, use the value provided to you.
 >
 > | System | URL | Credentials |
+> | ---- | ---- | ---- |
 > | Joule Work + Joule Studio (ex1-5)| [https://747238487.eu10.sapdas.cloud.sap/new/conversations](https://747238487.eu10.sapdas.cloud.sap/new/conversations) | User `AC391473UXX` (your participant number) |
 > | SAP S/4HANA Public Cloud (ex6-11)| [https://my427029.s4hana.cloud.sap/](https://my427029.s4hana.cloud.sap/) | User `AC391473UXX` (your participant number)|
 > | Joule Studio (ex6-11)| https://url.sap/fc8j65 | User `XP270-0NN` (your participant number) |

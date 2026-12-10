@@ -98,7 +98,7 @@ This will open the trace you want to investigate and we can see the Execution Fl
 
 👉 Select the trace and you will see the execution flow for that trace as shown in the screenshot below.
 
-![Trace execution flow in Joule Studio](../ex2/images/02_trace-details.png)
+![Trace execution flow in Joule Studio](../ex5/images/02_trace-details.png)
 
 > [!Note]
 > This is the same trace we observed in exercise 5.

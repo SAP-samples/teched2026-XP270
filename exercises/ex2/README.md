@@ -2,6 +2,16 @@
 
 In this exercise, you will learn how to interact with agents via Joule Work and this will help you understand the broader picture on how end users would work with agents in an interactive manner.
 
+Joule Work is SAP's AI-powered engagement layer — the product through which users interact with Joule Assistants and Joule Agents across the SAP portfolio and third-party applications. Joule Work is delivered exclusively through the SAP-managed provisioning model, where SAP provisions and operates the full underlying stack and customers manage their landscape through a self-service experience in SAP for Me.
+
+## Architecture Joule Work
+
+The architecture of **Joule Work** consists of two parts: the SAP Business AI Platform, a fully SAP-managed, multi-tenant foundation provisioned and operated by SAP, and the Joule AI solution layer — SAP's portfolio-wide AI capability that delivers intent-driven, end-to-end business process automation across SAP and non-SAP systems. Together they provide everything needed to build and run the Autonomous Enterprise, from the engagement layer and development environment to governed connectivity, grounded data, and enterprise-wide observability.
+
+   ![](./images/jw-ref-arc.png)
+
+More details on the reference architecture of **Joule Work** can be found [here on SAP Architecture Center](https://architecture.learning.sap.com/docs/ref-arch/bc7811)
+
 # Exercise 2.1 - Invoke Feedback Classifier Agent by interacting with Joule Work
 
 1. Using a browser (preferably Chrome) launch Joule Work: [https://747238487.eu10.sapdas.cloud.sap/new/conversations](https://747238487.eu10.sapdas.cloud.sap/new/conversations) with user **AC391473UXX** and the password provided by the instructor. XX is a placeholder for a number that the instructor assigned to you.
