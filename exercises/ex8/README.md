@@ -57,7 +57,7 @@ We can view and monitor various metrics for the agents in your tenant, for examp
 
 - Name
 - Description
-- Health score: Green (100-90) , Yellow (89-70), or Red (69-0)
+- Health score: Green (100-90), Yellow (89-70), or Red (69-0)
 - Health status: Possible statuses are - healthy, degraded, unhealthy.
 - Sessions: Number of times the agent has run
 
@@ -110,7 +110,7 @@ This will open the trace you want to investigate and we can see the Execution Fl
 
 ## Summary
 
-We've seen how agent telemetry flows into SAP Cloud ALM and what an operations team watches there — evaluation rates, error patterns, session volumes, and trends — and how that complements the developer-facing monitoring in Joule Studio. In the next exercise we look at agent *behaviour* with SAP Signavio.
+We've seen how agent telemetry flows into SAP Cloud ALM and what an operations team watches there — task success rates, error patterns, session volumes, and trends — and how that complements the developer-facing monitoring in Joule Studio. In the next exercise we look at agent *behaviour* with SAP Signavio.
 
 ## Further Study
 

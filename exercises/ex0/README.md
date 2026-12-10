@@ -1,9 +1,9 @@
 # Exercise 00 - Getting Started
 
 Before we start operating our AI agent, let's make sure you can reach the systems we will use during the session and get your bearings in each one.
-The first part of the exercises (exercise 1 to 5) is operated in another system than the later ones (exercise 6 -11).
+The first part of the exercises (exercise 1 to 5) is operated in another system than the later ones (exercise 6 to 11).
 
-In this session you take the role of a member of the **AI Governance Center of Excellence** at **GlobalFlex AG** (see the [business scenario](../../README.md#business-scenario) in the main README). First a custom agent needs to be build. And later you walk through a scenario where a custom finance agent has already been deployed on Joule Studio. Over the next exercises you will explore it, monitor it, govern it, and observe how it behaves — the full "day in the life" of operating an agent at scale.
+In this session you take the role of a member of the **AI Governance Center of Excellence** at **GlobalFlex AG** (see the [business scenario](../../README.md#business-scenario) in the main README). First, you build a custom agent. Later, you walk through a scenario where a custom finance agent has already been deployed on Joule Studio. Over the next exercises you will explore it, monitor it, govern it, and observe how it behaves — the full "day in the life" of operating an agent at scale.
 
 At the end of this exercise, you'll have successfully logged in to the systems you need and understood what each one is for.
 
@@ -26,7 +26,7 @@ At the end of this exercise, you'll have successfully logged in to the systems y
 
 Every participant has their own Joule Work, Joule Studio user and their own copy of the finance agent so you can work without affecting anyone else.
 
-👉 Note your **participant number** — it is the two-digit suffix of your Joule Studio user, in the form `XP270-0NN` (for example, `XP270-007`, where your number is `07`). You will reuse this number throughout the session to login to the different systems.
+👉 Note your **participant number** — it is the two-digit suffix of your Joule Studio user, in the form `XP270-0NN` (for example, `XP270-007`, where your number is `07`). You will reuse this number throughout the session to log in to the different systems.
 
 ## The systems you will use
 
@@ -35,7 +35,7 @@ Take two minutes to understand what each system is for before we start.
 - **Joule Studio** is SAP's AI-first environment to create and run AI agents, apps, and workflows — from intent to deployment. It is where our agent was built, deployed, and where its runtime monitoring lives. You reach it through **Joule Work**, the intelligent workspace that coordinates AI across the organization.
 - **SAP LeanIX** is SAP's enterprise architecture management platform. Its **AI Agent Hub** module is where we govern agents, MCP servers, and LLMs across the whole landscape — SAP-native, custom, and third-party.
 - **SAP Cloud Identity Services** manages the identity, authentication, and authorizations behind each agent.
-- **SAP Signavio** analyses how agents actually behave, by mining their execution traces.
+- **SAP Signavio** analyzes how agents actually behave, by mining their execution traces.
 - **SAP Cloud ALM** provides the operations dashboards that track agent performance in production.
 
 ## Log in
@@ -59,7 +59,7 @@ Take two minutes to understand what each system is for before we start.
 
 > [!NOTE]
 >
-> The first time you login, it is likely that you will need to set a job role and what you will use the system for. Select the appropriate options, e.g. *Enterprise Architect* and *Establish architecture transparency and practices* respectively and continue by selecting **Submit**.
+> The first time you log in, it is likely that you will need to set a job role and what you will use the system for. Select the appropriate options, e.g. *Enterprise Architect* and *Establish architecture transparency and practices* respectively and continue by selecting **Submit**.
 
 ![SAP AI Agent Hub home](images/00_leanix-ai-agent-hub-home.png)
 

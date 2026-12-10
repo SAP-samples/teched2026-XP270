@@ -55,13 +55,13 @@ The goal is that our agents don't just *work* — but work *transparently*, *eff
 
 ![Analysis configuration in SAP Signavio](images/06_signavio-mine-analyze-analysis-configuration.png)
 
-An analysis configuration is created in SAP Signavio Process Intelligence for the end-to-end processes that we want to analyse. There are two configurations available to us:
+An analysis configuration is created in SAP Signavio Process Intelligence for the end-to-end processes that we want to analyze. There are two configurations available to us:
 
 - Agent Value & Process Impact
 - Analyze Agent Execution Performance
 
 > [!IMPORTANT]
-> The configuration above have been set up in the tenant to facilitate the analysis of agent behaviour. The ***Agent Value & Process Impact*** configuration is what customers currently get in their tenant by default and ***Analyze Agent Execution Performance*** is a sneak preview on upcoming dashboard that will be available soon.
+> The configurations above have been set up in the tenant to facilitate the analysis of agent behaviour. The ***Agent Value & Process Impact*** configuration is what customers currently get in their tenant by default and ***Analyze Agent Execution Performance*** is a sneak preview on upcoming dashboard that will be available soon.
 
 ## Step 2 — Explore the Analyze Agent Execution Performance configuration
 
@@ -76,7 +76,7 @@ Under the **Mine and Analyze** section, we get the Data Management section (we c
 
 ![Data Management section in SAP Signavio](images/06_data-management-in-signavio.png)
 
-In a data pipeline, you define how the pipeline extracts and transforms data, and where to load the data. A data pipeline can have different source data systems. In the case of the ***Analyze Agent Execution Performance*** configuration, the source is the live SAP-managed system. For a transformed data to be available for custom analysis, you must link analysis configuration to a data pipeline. Within the data pipeline, we can see the overview, connections, schedule and pipeline log.
+In a data pipeline, you define how the pipeline extracts and transforms data, and where to load the data. A data pipeline can have different source data systems. In the case of the ***Analyze Agent Execution Performance*** configuration, the source is the live SAP-managed system. For transformed data to be available for custom analysis, you must link analysis configuration to a data pipeline. Within the data pipeline, we can see the overview, connections, schedule and pipeline log.
 
 ![Data pipeline overview in SAP Signavio](images/06_data-pipeline-overview-in-signavio.png)
 
@@ -84,7 +84,7 @@ We can inspect the data provided from our data source. In the case of the ***AiA
 
 ![Agent metadata from data source](images/06_agent-metadata-from-data-source.png)
 
-We can also control how often the ETL process runs to extract, transform, and load the data from the source system into the pipeline. Lets remember that analysing process data doesn't necessarily require to be real-time; it can be scheduled according to the needs of the analysis.
+We can also control how often the ETL process runs to extract, transform, and load the data from the source system into the pipeline. Let's remember that analyzing process data doesn't necessarily need to happen in real time; it can be scheduled according to the needs of the analysis.
 
 ![Data pipeline schedule in SAP Signavio](images/06_data-pipeline-schedule-in-signavio.png)
 

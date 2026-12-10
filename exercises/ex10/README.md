@@ -1,4 +1,4 @@
-# Call an Joule Agent from a Third Party Client - Getting Started - Explore Landscapes
+# Exercise 10 - Integration with Third-Party Agents
 
 Understanding these environments is the foundation for all subsequent exercises.
 
@@ -7,7 +7,15 @@ Understanding these environments is the foundation for all subsequent exercises.
 After completing these steps you will have:
 
 - An overview of the SAP Business AI Platform and the components relevant to this session (the Agent Gateway, SAP Cloud Identity Services, and the already-deployed Joule agent)
-- Understood the end-to-end architecture: how a a thrid party client will eventually call through the Agent Gateway to a Joule agent
+- Understood the end-to-end architecture: how a third-party client will eventually call through the Agent Gateway to a Joule agent
+
+## Prerequisites
+
+Make sure the following tools are installed on your machine:
+
+- [Git](https://git-scm.com/downloads), to clone this repository
+- [Bruno](https://www.usebruno.com/downloads), the API client used in Exercise 11. If you can't install Bruno, you can run the same calls with curl instead (see [CURL.md](../ex11/bruno/CURL.md)).
+- [Visual Studio Code](https://code.visualstudio.com/) or any other text editor
 
 ## Clone this Repository
 
@@ -39,6 +47,9 @@ git branch --show-current
 ![](./images/extract-parameters-2.png)
 - You will be prompted for a password, which you get from your session speakers - enter it and click `OK`
 ![](./images/extract-parameters-3.png)
+> [!NOTE]
+> On macOS, open Terminal in the repository folder and run `unzip resources.zip` instead. Enter the password when prompted.
+
 - Open the extracted file `dsag-ki.txt`
 ![](./images/extract-parameters-4.png)
 - Choose Visual Studio Code
@@ -56,7 +67,7 @@ Before diving into the hands-on steps, familiarize yourself with the reference a
    - **Agentic AI & AI Agents on SAP Business AI Platform** — the foundational architecture for SAP's agent ecosystem
    - **Gemini Enterprise Integration with Joule Agents** — describes how Gemini Enterprise connects to SAP agents through the Agent Gateway
 
-3. As you read, look for the components you will encounter in the exercises ahead: the Agent Gateway, Joule Agents out of the Autonomouse Enterprise and Gemini Enterprise.
+3. As you read, look for the components you will encounter in the exercises ahead: the Agent Gateway, Joule Agents out of the Autonomous Enterprise and Gemini Enterprise.
 
 <details>
 <summary>Solution — SAP Architecture Center links</summary>

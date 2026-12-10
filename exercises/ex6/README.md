@@ -75,7 +75,7 @@ We've seen how to discover the Billing Document Retrieval agent in the AI Agent 
 
 SAP LeanIX gets agent usage data from SAP Cloud ALM. This allows Enterprise Architects to understand how agents are being used, track their activity, and make informed governance decisions based on real usage metrics.
 
-👉 Navigate to the fact sheet's **Analytics** tab. Here you can view usage data such as sessions, first active, and last active dates. These data comes from SAP Cloud ALM, you can see the Monitor Agent Health button on the top right corner, which will take you directly to SAP Cloud ALM.
+👉 Navigate to the fact sheet's **Analytics** tab. Here you can view usage data such as sessions, first active, and last active dates. This data comes from SAP Cloud ALM. You can see the Monitor Agent Health button on the top right corner, which will take you directly to SAP Cloud ALM.
 
 ![Agent Analytics tab](images/03_billing-adjustment-agent-analytics.png)
 

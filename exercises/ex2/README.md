@@ -24,7 +24,7 @@ More details on the reference architecture of **Joule Work** can be found [here 
 
    ![](./images/1.ClassifySentiment.png)
 
-**Agentic Thinking** mode is preselected in your Joule Work environment.
+**Agentic thinking** mode is preselected in your Joule Work environment.
 In **agentic thinking** mode, Joule provides advanced orchestration for complex, multi-step tasks. When activated, it uses a reasoning engine to autonomously plan, decompose, and execute tasks step by step.
 
 In this mode, Joule can support you with the following task
@@ -56,9 +56,7 @@ Use **agentic thinking** mode when you need to:
 
 *The actual response and details might vary due to changes on the service.*
 
-# Exercise 2.2 - Invoke by interacting with Joule Work
-
-In the
+# Exercise 2.2 - Invoke a product agent by interacting with Joule Work
 
 1. Start a new Conversation by selecting Joule Work > Conversations > **+ New** and start a new Conversation
 
@@ -66,9 +64,9 @@ In the
    <br>
    <br>![](./images/5.listProducts.png)
 
-3. Observe it's response, response details, steps it took and references it made use of.
+3. Observe its response, response details, steps it took and references it made use of.
 
-4. As **agentic thinking** is turn on and Joule Work uses multi-mode model, you can also upload files and combine queries in one conversation.
+4. As **agentic thinking** is turned on and Joule Work uses a multimodal model, you can also upload files and combine queries in one conversation.
 
 **Feel free to try and test out yourself using different prompts!**
 
@@ -77,6 +75,6 @@ Find also further details in the [SAP Help documentation for Joule Work](https:/
 
 ## Summary
 
-You've now interacted with Joule Work to invoke agents that have been created and deployed upfront. The agent used to retrieve product data.
+You've now interacted with Joule Work to invoke agents that have been created and deployed upfront: one agent classified the sentiment of customer feedback, and another one retrieved product data from SAP S/4HANA.
 
 Continue to - [Exercise 03 - Monitor Solutions and Agents with Joule Studio](../ex3/README.md)

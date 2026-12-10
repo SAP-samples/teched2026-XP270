@@ -18,7 +18,7 @@ At the end of this exercise, you'll have an understanding of how an agent's iden
 
 ## AI Agent Identity & Governance in SAP Landscapes
 
-The following diagram shows the major components of the Joule integration from an IAM perspective at a leadership level. SAP Cloud Identity Services act as the central interface containing the SAP-landscape-relevant human identities and agent identities. SAP Cloud Identity Services integrates with the SAP applications in scope in an SAP-managed way. This architecture is a key pillar in the Agent Governance framework for an SAP landscape.
+The following diagram shows the major components of the Joule integration from an IAM perspective at a leadership level. SAP Cloud Identity Services acts as the central interface containing the SAP-landscape-relevant human identities and agent identities. SAP Cloud Identity Services integrates with the SAP applications in scope in an SAP-managed way. This architecture is a key pillar in the Agent Governance framework for an SAP landscape.
 
 ![AI Agent Identity & Governance in SAP Landscapes reference architecture](images/04_reference-architecture.png)
 
@@ -75,7 +75,7 @@ Access assignments are not inherited. If an assistant invokes one or more agents
 
 ## Summary
 
-You now know where an agent's identity truly lives — SAP Cloud Identity Services — the different categories of agents and how the system manages authorizations in two phases. This is the access-control foundation relevant to grant the appropriate Agent and Assistants access to users.
+You now know where an agent's identity truly lives — SAP Cloud Identity Services — the different categories of agents and how the system manages authorizations in two phases. This is the access-control foundation for granting users the appropriate access to agents and assistants.
 
 ## Further Study
 

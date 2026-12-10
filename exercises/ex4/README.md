@@ -1,10 +1,10 @@
 # Exercise 04 - Build, Test, Deploy and Operate an agentic solution with Joule Studio
 
-In this exercise, we will create a solution that would comprise of an agent and MCP servers that would interact with SAP S/4HANA Cloud Public Edition to retrieve information on products. The solution would then be tested, deployed & monitored. You will also interact with the agent that you created in Joule Work Conversations.
+In this exercise, we will create a solution that would consist of an agent and MCP servers that would interact with SAP S/4HANA Cloud Public Edition to retrieve information on products. The solution would then be tested, deployed & monitored. You will also interact with the agent that you created in Joule Work Conversations.
 
 ## Exercise 04.1 Create a solution via Joule Studio
 
-After completing these steps you would have created a solution that comprise of an agent and MCP servers that would interact with an SAP S/4HANA Cloud Public Edition system to retrieve information on products.
+After completing these steps you would have created a solution that consists of an agent and MCP servers that would interact with an SAP S/4HANA Cloud Public Edition system to retrieve information on products.
 Generate production-ready agentic solutions based on an approved specification.
 Joule Studio helps you create the solution that best meets your requirements.
 In this exercise you will create a custom Joule agent as solution.
@@ -23,7 +23,7 @@ Communicates with other agents: Discovers and invokes other agents via the A2A (
 
 To create an effective agent, you should define a clear intent statement by describing the specific analysis or tasks that the agent should perform, the exact SAP data it requires for access, and the business challenge you are aiming to solve.
 
-1. Log-in to [Joule Work](https://747238487.eu10.sapdas.cloud.sap/new/build/) & Navigate to Joule Studio and start to create a new solution.
+1. Log in to [Joule Work](https://747238487.eu10.sapdas.cloud.sap/new/build/) & Navigate to Joule Studio and start to create a new solution.
    <br>
    <br>![](./images/1.JouleStudio.png)
 
@@ -73,7 +73,7 @@ These questions help Joule Studio understand your specific requirements before i
       <br>
       <br>![](./images/4.ClarifyingQuestions-2.png)
     
-    - What does success look like? **Specify**: `Reduce time from to find product info (from 5 mins to under 30 seconds)`
+    - What does success look like? **Specify**: `Reduce time to find product info (from 5 mins to under 30 seconds)`
       <br>
       <br>![](./images/4.ClarifyingQuestions-2.png)
 
@@ -142,7 +142,7 @@ Building and assembling the solution with its artifacts might take some time. So
 
 ## Exercise 04.2 Observe the artifacts created and explore the tests generated
 
-After completing these steps you will have learnt more about the agent and MCP server created and the generated automated tests.
+After completing these steps you will have learned more about the agent and MCP server created and the generated automated tests.
 The Testing step validates the solution before production deployment.
 Testing ensures your solution works as expected before it reaches production users. Catching issues here avoids disruptions to your business processes later.
 Joule Studio runs automated tests against the generated code and reports the results on the Testing page; you can also interact with the running agent on the Solution page to confirm it behaves as expected.
@@ -169,11 +169,11 @@ Further details on the **Testing** in Joule Studio can be found [here](https://h
 
 ## Exercise 04.3 Test your Agent
 
-After completing these steps you will have learnt how to test your agent that does not hit the backend systems
+After completing these steps you will have learned how to test your agent without calling the backend systems
 
 1. Navigate to Preview > Agent
     
-2. Interact with your agent with a few questions and observe it's response
+2. Interact with your agent with a few questions and observe its response
     - List 5 products
       <br>
       <br>![](./images/18.TestAgent-1.png) 
@@ -199,15 +199,15 @@ After completing these steps you will learn how to deploy and understand the sta
       <br>
       <br>![](./images/22.DeploymentHistory.png)  
 
-**Deployment might takes some time. So you might proceed with the next exercises!**
+**Deployment might take some time, so you can proceed with the next exercises!**
 
 ## Exercise 04.5 Try out your Agent with Joule Studio and Joule Work Conversations
 
-After completing these steps you will learn test your agent as an end user. 
+After completing these steps you will learn how to test your agent as an end user. 
 
 1. Ask the instructor to grant you access to try out your agent
 
-2. Log-off and Log back in with same user `AC391473UXX` and the password that was provided earlier
+2. Log off and log back in with the same user `AC391473UXX` and the password that was provided earlier
       <br>
       <br>![](./images/SignOut.png)
       <br>
@@ -217,12 +217,12 @@ After completing these steps you will learn test your agent as an end user.
       <br>
       <br>![](./images/23.TryOut-AfterDeployment.png)  
 
-5. Interact with your agent with a few questions and observe it's response
+5. Interact with your agent with a few questions and observe its response
     - `List 5 products`
 
     - `List top 5 products sold last month`
 
-3. Navigate to Conversations and interact with you with the following conversations and observe it's response
+3. Navigate to Conversations and interact with your agent using the following prompts and observe its response
     
     > Note: you can get the agent name from the Solution > Manage > Overview
 
@@ -234,7 +234,7 @@ After completing these steps you will learn test your agent as an end user.
 
 ## Exercise 04.6 Monitor your Agent
 
-After completing these steps you will learn how your agent is performing in the real world. You can monitor and understand it's success rate and get details of each execution.
+After completing these steps you will learn how your agent is performing in the real world. You can monitor and understand its success rate and get details of each execution.
 
 1. Navigate to Manage > Monitoring & Analytics > product-master-data-agent (agent name) > Monitoring
 
@@ -245,7 +245,7 @@ After completing these steps you will learn how your agent is performing in the 
 
 ## Summary
 
-You've now created a solution comprising of an agent and MCP servers. You now understand the different steps for building an agent using Joule Studio, the lifecycle and are in a position to deploy, run and monitor the solution and agent.
+You've now created a solution consisting of an agent and MCP servers. You now understand the different steps for building an agent using Joule Studio, the lifecycle and are in a position to deploy, run and monitor the solution and agent.
 
 ## Developing with Joule Studio CLI
 

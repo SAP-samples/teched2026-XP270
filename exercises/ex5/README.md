@@ -27,7 +27,7 @@ The finance team needs faster access to the 10 most recent billing documents fro
 
 ![The Billing Document Retrieval agent in Joule Studio - detail view](images/02_agent-overview.png)
 
-👉 Review the Intent, Requirements, and Specifications. This will give you a good understand of the agent is capable of and how it is expected to operate.
+👉 Review the Intent, Requirements, and Specifications. This will give you a good understanding of what the agent is capable of and how it is expected to operate.
 
 👉 Look at the Solution Artifacts. Connectivity to the SAP S/4HANA Cloud system is established **once**, during deployment, through the **Agent Gateway**, and reused consistently. Mock data is available for testing purposes.
 
@@ -66,7 +66,7 @@ The **Solution Assets table** lists every asset in the solution — CAP applicat
 
 
 > [!TIP]
-> We can also test the deployed solution directly from this section by going to selecting the agent (***billing-document-retrieval-xp270***) within the **Try Deployed Solution** section.
+> We can also test the deployed solution directly from this section by selecting the agent (***billing-document-retrieval-xp270***) within the **Try Deployed Solution** section.
 > ![Try Deployed Solution section in Joule Studio](images/02_agent_try_deployed_solution.png)
 
 ### The Monitoring & Analytics section
@@ -134,7 +134,7 @@ Administrators need a comprehensive overview of all solutions in their tenant an
 ![Administrator Solution Monitoring](images/02_admin-solution-monitoring.png)
 
 > [!NOTE]
-> In our environment, we don't have access to the full set of administrative features. The screenshots shown in this section are from a different environment with full administrative access. This is similar to the view that you will see as an administrator of your companies Joule Studio environment in the future 😉.
+> In our environment, we don't have access to the full set of administrative features. The screenshots shown in this section are from a different environment with full administrative access. This is similar to the view that you will see as an administrator of your company's Joule Studio environment in the future 😉.
 
 Admins can see the following tabs:
 
@@ -186,7 +186,7 @@ This tab provides the list of all runs of all artifacts, along with their soluti
 
 ## Summary
 
-We've met our agent, are now familiar with the Manage section in Joule Studio to understand Monitoring & Analytics that we have available for our agent, e.g. its health — error rate, latency percentiles, evaluation quality, and individual traces. Also, we explore the different Administrator tabs for solutions, artifacts, and runs for a Joule Studio environment. That is the "operate" view from the *build* side. But Joule Studio only sees agents it runs. In the next exercise we'll switch to the governance side and see our agent appear in SAP AI Agent Hub, alongside every other agent in the landscape.
+We've met our agent, are now familiar with the Manage section in Joule Studio to understand Monitoring & Analytics that we have available for our agent, e.g. its health — error rate, latency percentiles, and individual traces. Also, we explore the different Administrator tabs for solutions, artifacts, and runs for a Joule Studio environment. That is the "operate" view from the *build* side. But Joule Studio only sees agents it runs. In the next exercise we'll switch to the governance side and see our agent appear in SAP AI Agent Hub, alongside every other agent in the landscape.
 
 ## Further Study
 

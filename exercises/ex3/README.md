@@ -44,7 +44,7 @@ Use Joule Studio's built-in observability to track asset performance, inspect in
 
 After completing these steps you will learn how to monitor agents and get into details of a single invocation.
 This tab is available for custom agents. The metrics shown differ by asset type.
-For Custom Agents you can view two summary cards that show aggregated performance for the selected period:
+For custom agents, you can view two summary cards that show aggregated performance for the selected period:
 
 | Card | What It Shows |
 |-------|-----|
@@ -89,6 +89,6 @@ As a developer, check this view immediately after deploying a change. Set the ti
 
 ## Summary
 
-You've now understand how to check the current status of the solution and it's artifacts. You know how to test out the solution and monitor a solution.
+You now understand how to check the current status of the solution and its artifacts. You know how to test out the solution and monitor a solution.
 
 Continue to - [Exercise 04 - Build, Test, Deploy and Operate an agentic solution with Joule Studio](../ex4/README.md)
