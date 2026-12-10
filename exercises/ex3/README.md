@@ -12,7 +12,7 @@ After completing these steps you will learn how to understand if the solution an
 
 Use Joule Studio's built-in observability to track asset performance, inspect individual runs, and investigate failures.
 
-1. Using a browser (preferably Chrome) launch Joule Work: [https://747238487.eu10.sapdas.cloud.sap/new/conversations](https://747238487.eu10.sapdas.cloud.sap/new/conversations) with AC391473UXX and the provided password
+1. Using a browser (preferably Google Chrome) launch Joule Work: [https://747238487.eu10.sapdas.cloud.sap/new/conversations](https://747238487.eu10.sapdas.cloud.sap/new/conversations) with AC391473UXX and the provided password
 
 2. Select Joule Work > Joule Studio > Sentiment Agent
    <br>

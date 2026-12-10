@@ -1,6 +1,6 @@
-# Exercise 11 - Call the Joule Agent via SAP's Agent Gateway
+# Exercise 11 - Call the Joule Agent via the Agent Gateway
 
-In this exercise you call a Joule agent through SAP's Agent Gateway. The setup in SAP for Me and SAP Cloud Identity Services was **completed in advance on your behalf** — you cannot perform it live in the workshop, but you will **read through** what was configured so you understand the trust chain. You then discover the callable agent via [Agent Resource Discovery (ARD)](https://agenticresourcediscovery.org/) and invoke it with the [Bruno API client](https://www.usebruno.com/).
+In this exercise you call a Joule agent through the Agent Gateway. The setup in SAP for Me and SAP Cloud Identity Services was **completed in advance on your behalf** — you cannot perform it live in the workshop, but you will **read through** what was configured so you understand the trust chain. You then discover the callable agent via [Agent Resource Discovery (ARD)](https://agenticresourcediscovery.org/) and invoke it with the [Bruno API client](https://www.usebruno.com/).
 
 The sub-steps:
 - **11.1 & 11.2** — *read-through*: understand the Agent Gateway Consumer and the SAP Cloud Identity Services OIDC application that were created for you.
@@ -11,7 +11,7 @@ The sub-steps:
 
 > **Read-through only.** The steps below were already performed in advance for your workshop tenant — you are not expected (and will not have the access) to do them live. Read them to understand how the external agent's identity was established. The full procedure is documented in the official SAP Help tutorial: [Creating an Agent Gateway Consumer System](https://help.sap.com/docs/CROSS_DOMAIN_AGENTS/4d8be6737cf24797bf753cbcc6e2288f/f6f218644e704192b3a9b7af0f5794b4.html).
 
-An agent gateway consumer system in SAP for Me represents the external agent that is integrated with SAP agents through the SAP's Agent Gateway. It establishes the agent's identity record and is referenced by all subsequent formation assignments.
+An Agent Gateway Consumer system in SAP for Me represents the external agent that is integrated with SAP agents through the Agent Gateway. It establishes the agent's identity record and is referenced by all subsequent formation assignments.
 
 ### Creating the System
 
@@ -62,7 +62,7 @@ Three formations must be assigned in order. Each formation produces a configurat
 3. Select the **Agent Gateway** system, **SAP Cloud Identity** system and your `XP270-AGW-Consumer` system (System Type: Agent Gateway Consumer) and click **Next Step**.
 4. Review and **Create**.
 
-> **Result:** The dependency between the agent's identity and the agent gateway is established, enabling your system to call SAP agents through the agent gateway.
+> **Result:** The dependency between the agent's identity and the Agent Gateway is established, enabling your system to call SAP agents through the Agent Gateway.
 
 ![](./images//sap4me-5.png)
 ![](./images//sap4me-6.png)
@@ -103,7 +103,7 @@ When the Agent Gateway Consumer system was included in the **Integration with SA
 
 ## Exercise 11.3 - Discover the Agent via ARD
 
-Before you can call an agent, you need to know **which** agents are reachable through the Agent Gateway and **which of them are callable**. SAP's Agent Gateway exposes an **Agent Resource Discovery (ARD)** document for exactly this: a catalogue of the agents behind the gateway, each with its identifier, agent-card URL, and metadata. The ARD document is the high-level overview; the **agent card** of the callable agent then gives you the specific details — including the A2A endpoint you need to invoke it.
+Before you can call an agent, you need to know **which** agents are reachable through the Agent Gateway and **which of them are callable**. The Agent Gateway exposes an **Agent Resource Discovery (ARD)** document for exactly this: a catalogue of the agents behind the gateway, each with its identifier, agent-card URL, and metadata. The ARD document is the high-level overview; the **agent card** of the callable agent then gives you the specific details — including the A2A endpoint you need to invoke it.
 
 You run discovery with the provided Bruno collection, starting from the same OAuth token flow you will reuse to invoke the agent.
 
@@ -141,7 +141,7 @@ Add or adjust the following entries:
      "entries": [
        {
          "identifier": "urn:air:sap.com:sap.joule:agent1:v1",
-         "displayName": "SAP Joule Agent 1",
+         "displayName": "Joule Agent 1",
          "type": "application/a2a-agent-card+json",
          "url": "https://eu10.access.sapdas.cloud.sap/v1/a2a/sap.joule:agent1:v1/ba8c48c3-c204-4786-a194-e5fefc2abb9a/.well-known/agent-card.json",
          "version": "1.0.0",
@@ -152,7 +152,7 @@ Add or adjust the following entries:
        },
        {
          "identifier": "urn:air:sap.com:sap.joule:agent2:v1",
-         "displayName": "SAP Joule Agent 2",
+         "displayName": "Joule Agent 2",
          "type": "application/a2a-agent-card+json",
          "url": "https://eu10.access.sapdas.cloud.sap/v1/a2a/sap.joule:agent2:v1/cb4c48c3-c204-3786-a094-a6fefb2ebfff/.well-known/agent-card.json",
          "metadata": {
@@ -164,9 +164,9 @@ Add or adjust the following entries:
      ]
    }
    ```
-    [Agentic Resource Discovery Specification (ARD)](https://agenticresourcediscovery.org/) is an open discovery protocol for agentic resources ([GitHub: ards-project/ard-spec](https://github.com/ards-project/ard-spec)). It allows an AI client to ask: "What is available for this task?" and lets a discovery service answer with matching resources. For how SAP's Agent Gateway exposes these endpoints, see [Discovering SAP Agents Using Agentic Resource Discovery Endpoints](https://help.sap.com/docs/CROSS_DOMAIN_AGENTS/4d8be6737cf24797bf753cbcc6e2288f/418a00aac347473e866cb7987119b9f9.html).
+    [Agentic Resource Discovery Specification (ARD)](https://agenticresourcediscovery.org/) is an open discovery protocol for agentic resources ([GitHub: ards-project/ard-spec](https://github.com/ards-project/ard-spec)). It allows an AI client to ask: "What is available for this task?" and lets a discovery service answer with matching resources. For how the Agent Gateway exposes these endpoints, see [Discovering SAP Agents Using Agentic Resource Discovery Endpoints](https://help.sap.com/docs/CROSS_DOMAIN_AGENTS/4d8be6737cf24797bf753cbcc6e2288f/418a00aac347473e866cb7987119b9f9.html).
 
-6. Find the entry whose `metadata.callable` is `true` — that is the agent you are allowed to invoke. Note that some entries are **not** callable: `SAP Joule Agent 1` itself has `"callable": false`, while the **SAP Joule Agent 2** is callable (reflect what Systems we have put into the Formation 3 with our Agent Gateway Consumer System). As an example, inspect the [Billing Assistant](https://discovery-center.cloud.sap/ai-assistant/c2af7b30-3f8b-4651-b63b-3f193d0dc05d/) where the [Billing Orchestration Agent](https://help.sap.com/docs/AUTONOMOUS_FINANCE_DOMAIN/c4c363ea6a7148dd896991679f786cf6/4eab1b8efe5e4b78b59be7106a0e1460.html) serves as a unified conversational interface to other billing agents via Joule. Based on the nature of your request, the agent delegates billing-related tasks to the responsible agent, like the Billing Creation Agent, the Billing Anomaly Agent, the Billing Adjustment Agent,the Billing Posting Agent or the Error Explanation and Resolution Agent. All the agents can be discovered in the ARD Document -  the response of the *(3) Fetch ARD Document* request.
+6. Find the entry whose `metadata.callable` is `true` — that is the agent you are allowed to invoke. Note that some entries are **not** callable: `Joule Agent 1` itself has `"callable": false`, while the **Joule Agent 2** is callable (reflect what Systems we have put into the Formation 3 with our Agent Gateway Consumer System). As an example, inspect the [Billing Assistant](https://discovery-center.cloud.sap/ai-assistant/c2af7b30-3f8b-4651-b63b-3f193d0dc05d/) where the [Billing Orchestration Agent](https://help.sap.com/docs/AUTONOMOUS_FINANCE_DOMAIN/c4c363ea6a7148dd896991679f786cf6/4eab1b8efe5e4b78b59be7106a0e1460.html) serves as a unified conversational interface to other billing agents via Joule. Based on the nature of your request, the agent delegates billing-related tasks to the responsible agent, like the Billing Creation Agent, the Billing Anomaly Agent, the Billing Adjustment Agent,the Billing Posting Agent or the Error Explanation and Resolution Agent. All the agents can be discovered in the ARD Document -  the response of the *(3) Fetch ARD Document* request.
 
 To filter on the entry of the Billing Assistant in the response, use the **"Filter with JSONPath"** option in Bruno.
 <br>![](./images//bruno-12.png)
@@ -202,7 +202,7 @@ Use `$.entries[?(@.displayName == 'Billing Orchestration Agent')]` to show the e
 
 ## Exercise 11.4 - Invoke the SAP Agent with Bruno
 
-With `joule_agent_a2a_server_url` read from the agent card in discovery, you now call the agent end-to-end. After completing these steps you will have successfully called the Joule agent through SAP's Agent Gateway using the Agent Gateway Consumer.
+With `joule_agent_a2a_server_url` read from the agent card in discovery, you now call the agent end-to-end. After completing these steps you will have successfully called the Joule agent through the Agent Gateway using the Agent Gateway Consumer.
 
 1. Make sure the environment variables from Exercise 11.3 are configured, including `joule_agent_a2a_server_url` read from the agent card.
 
@@ -215,7 +215,7 @@ With `joule_agent_a2a_server_url` read from the agent card in discovery, you now
 
 ## Summary
 
-You've now read through the Agent Gateway Consumer setup in SAP for Me and SAP Cloud Identity Services, discovered the callable agent via ARD, and successfully called the Joule agent through SAP's Agent Gateway.
+You've now read through the Agent Gateway Consumer setup in SAP for Me and SAP Cloud Identity Services, discovered the callable agent via ARD, and successfully called the Joule agent through the Agent Gateway.
 
 ## Next
 

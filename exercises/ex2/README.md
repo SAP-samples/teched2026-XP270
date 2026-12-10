@@ -14,7 +14,7 @@ More details on the reference architecture of **Joule Work** can be found [here 
 
 # Exercise 2.1 - Invoke Feedback Classifier Agent by interacting with Joule Work
 
-1. Using a browser (preferably Chrome) launch Joule Work: [https://747238487.eu10.sapdas.cloud.sap/new/conversations](https://747238487.eu10.sapdas.cloud.sap/new/conversations) with user **AC391473UXX** and the password provided by the instructor. XX is a placeholder for a number that the instructor assigned to you.
+1. Using a browser (preferably Google Chrome) launch Joule Work: [https://747238487.eu10.sapdas.cloud.sap/new/conversations](https://747238487.eu10.sapdas.cloud.sap/new/conversations) with user **AC391473UXX** and the password provided by the instructor. XX is a placeholder for a number that the instructor assigned to you.
 
 2. Select Joule Work > Conversations > **+ New** and start a new Conversation. You will find the Conversations button in the left side pane.
 
@@ -42,7 +42,7 @@ Use **agentic thinking** mode when you need to:
 - Analyze documents and create professional outputs.
 - Perform sophisticated queries that require reasoning across different data sources.
 
-4. Now observe Joule Works response to your request
+4. Now observe Joule's response to your request
    <br>
    <br>![](./images/2.JouleResponse.png)
 

@@ -10,7 +10,7 @@ This repository contains the material for the **DSAG Thementage KI 2026 - Get Ha
 
 As AI agents move from prototype to production, the real challenge shifts from building to operating. This hands-on session gives you direct experience managing AI agents responsibly at scale on the SAP Business AI Platform — covering the orchestration, monitoring, observability, and access control patterns that enterprise deployments demand.
 
-Across the exercises you will follow a single agent through its whole life: you'll explore running agents on **Joule Work**, build agents and monitor a custom agent in **Joule Studio**, govern it and manage its lifecycle in the **SAP LeanIX AI Agent Hub** (together with the MCP servers it relies on and its identity in **SAP Cloud Identity Services**), observe its behaviour in **SAP Cloud ALM** and **SAP Signavio**, and see where it all fits in the reference architectures published on the **SAP Architecture Center**.
+Across the exercises you will follow a single agent through its whole life: you'll explore running agents on **Joule Work**, build agents and monitor a custom agent in **Joule Studio**, govern it and manage its lifecycle in **SAP AI Agent Hub**, built on SAP LeanIX (together with the MCP servers it relies on and its identity in **SAP Cloud Identity Services**), observe its behaviour in **SAP Cloud ALM** and **SAP Signavio**, and see where it all fits in the reference architectures published on the **SAP Architecture Center**.
 
 This session should give you the context and understanding of SAP Business AI Platform together with the integrated offering of SAP-managed Joule.
 
@@ -36,12 +36,12 @@ The agent at the centre of the story is a **finance agent** running on Joule Stu
 - [Exercise 3 - Monitor Solutions and Agents with Joule Studio](exercises/ex3/README.md)
 - [Exercise 4 - Build, Test, Deploy and Operate an agentic solution with Joule Studio](exercises/ex4/README.md)
 - [Exercise 5 - Explore and monitor your agent in Joule Studio](exercises/ex5/README.md)
-- [Exercise 6 - Govern your agent in the SAP LeanIX - AI Agent Hub](exercises/ex6/README.md)
+- [Exercise 6 - Govern your agent in SAP AI Agent Hub](exercises/ex6/README.md)
 - [Exercise 7 - Manage access with SAP Cloud Identity Services](exercises/ex7/README.md)
 - [Exercise 8 - Observe your agent in SAP Cloud ALM](exercises/ex8/README.md)
 - [Exercise 9 - Observe agent behaviour with SAP Signavio](exercises/ex9/README.md)
 - [Exercise 10 - Integration with Third-Party Agents](exercises/ex10/README.md)
-- [Exercise 11 - Call the Joule Agent via SAP's Agent Gateway](exercises/ex11/README.md)
+- [Exercise 11 - Call the Joule Agent via the Agent Gateway](exercises/ex11/README.md)
 
 The system details and credentials you need are listed once, in [Getting Started](exercises/ex0/README.md).
 

@@ -34,7 +34,7 @@ Our finance agent does not live in isolation — it sits on the **SAP Business A
 |--------|------------------|---------------------------|
 | **Build** | Development tools for agents and workflows | Joule Studio (Exercise 2) |
 | **Contextualize and Reason** | Harmonized business data and domain knowledge the agent reasons over | The SAP S/4HANA Cloud data our agent reads via the Agent Gateway |
-| **Govern** | Lifecycle management, compliance, and observability | SAP LeanIX AI Agent Hub, Cloud ALM, Signavio (Exercises 3 to 6) |
+| **Govern** | Lifecycle management, compliance, and observability | SAP AI Agent Hub, SAP Cloud ALM, SAP Signavio (Exercises 3 to 6) |
 
 This is the arc of the whole session: we **build and run** in Joule Studio, we **reason** over governed SAP data, and we **govern and observe** everything through the AI Agent Hub and the observability tools around it.
 
@@ -42,7 +42,7 @@ This is the arc of the whole session: we **build and run** in Joule Studio, we *
 
 A few supporting components make "operate at scale" possible — keep these names in mind, because you'll meet each one:
 
-- **SAP LeanIX (AI Agent Hub)** — the vendor-agnostic command centre for discovering and governing AI agents, MCP servers, and LLMs across the landscape.
+- **SAP AI Agent Hub (built on SAP LeanIX)** — the vendor-agnostic command centre for discovering and governing AI agents, MCP servers, and LLMs across the landscape.
 - **SAP Cloud Identity Services** — manages agent identities and authorizations. The effective permission at runtime is the *intersection* of the user's permissions and the agent's permissions.
 - **SAP Cloud ALM** and **SAP Signavio** — receive execution telemetry so you can monitor performance and mine actual behaviour.
 

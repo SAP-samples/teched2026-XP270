@@ -125,7 +125,7 @@ The trace list shows every execution in the selected time window. Selecting a tr
 This level of detail makes it possible to answer precise questions: *Why did this specific run fail? Which tool call timed out? Did the model receive the expected context?*
 
 > [!TIP]
-> The agent traces are synced to Cloud ALM automatically, allowing you to correlate trace data with other operational and development activities in the cloud environment. Also, the aggregated trace data is synced from Cloud ALM to The AI Agent Hub in LeanIX. We will see this in future exercises.
+> The agent traces are synced to SAP Cloud ALM automatically, allowing you to correlate trace data with other operational and development activities in the cloud environment. Also, the aggregated trace data is synced from SAP Cloud ALM to SAP AI Agent Hub. We will see this in future exercises.
 
 ## Step 3 - Joule Studio Administrator - Solution Monitoring
 
@@ -186,7 +186,7 @@ This tab provides the list of all runs of all artifacts, along with their soluti
 
 ## Summary
 
-We've met our agent, are now familiar with the Manage section in Joule Studio to understand Monitoring & Analytics that we have available for our agent, e.g. its health — error rate, latency percentiles, evaluation quality, and individual traces. Also, we explore the different Administrator tabs for solutions, artifacts, and runs for a Joule Studio environment. That is the "operate" view from the *build* side. But Joule Studio only sees agents it runs. In the next exercise we'll switch to the governance side and see our agent appear in the SAP LeanIX AI Agent Hub, alongside every other agent in the landscape.
+We've met our agent, are now familiar with the Manage section in Joule Studio to understand Monitoring & Analytics that we have available for our agent, e.g. its health — error rate, latency percentiles, evaluation quality, and individual traces. Also, we explore the different Administrator tabs for solutions, artifacts, and runs for a Joule Studio environment. That is the "operate" view from the *build* side. But Joule Studio only sees agents it runs. In the next exercise we'll switch to the governance side and see our agent appear in SAP AI Agent Hub, alongside every other agent in the landscape.
 
 ## Further Study
 
@@ -195,4 +195,4 @@ We've met our agent, are now familiar with the Manage section in Joule Studio to
 
 ## Next
 
-Continue to 👉 [Exercise 06 - Govern your agent in the SAP LeanIX AI Agent Hub](../ex6/README.md)
+Continue to 👉 [Exercise 06 - Govern your agent in SAP AI Agent Hub](../ex6/README.md)

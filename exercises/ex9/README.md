@@ -32,7 +32,7 @@ Every run your agent performs leaves an execution trace — the same raw materia
 - **Monitor cost** — track the computational and LLM-related expense of each run to keep performance cost-efficient
 - **Benchmark performance** — compare agent iterations and paths across the landscape to find the slow or costly ones and target refinement
 
-Agent mining is available natively for **SAP Joule Agents**, and it extends to **third-party or custom-built agents** too — a single, unified lens across the whole AI landscape.
+Agent mining is available natively for **Joule Agents**, and it extends to **third-party or custom-built agents** too — a single, unified lens across the whole AI landscape.
 
 > [!NOTE]
 > This is the same discipline SAP Signavio applies to business processes, now pointed at agents. Instead of mining how a purchase order flows through our systems, we mine how an agent flows through its own decisions and tool calls.
@@ -98,7 +98,7 @@ Back in the Overview of the data pipeline, we can see the 10 most recent runs of
 
 ![Analyze Agent Execution Performance dashboard in SAP Signavio](images/06_analyze-agent-execution-performance-dashboard.png)
 
-As mentioned in exercise 3, agent data shown in Signavio is available only if we've first enabled Agent Mining in the agent fact sheet in SAP LeanIX. Therefore, we will not see all agents from the landscape here.
+As mentioned in exercise 3, agent data shown in SAP Signavio is available only if we've first enabled Agent Mining in the agent fact sheet in SAP LeanIX. Therefore, we will not see all agents from the landscape here.
 
 👉 We are in the ***Improve AI Agent Operations*** tab of the dashboard. Explore the data available here.
 
@@ -119,13 +119,13 @@ Now, we will explore the ***Agent Value & Process Impact*** dashboard to give yo
 ![Agent Value & Process Impact dashboard in SAP Signavio](images/06_agent-value-process-impact-dashboard.png)
 
 > [!IMPORTANT]
-> **Why this matters:** behaviour mining closes the operate loop. Monitoring (Joule Studio, Cloud ALM) tells you an agent needs attention; governance (AI Agent Hub) controls its lifecycle and approval; and behaviour mining (Signavio) gives you the evidence to decide *what to change* — refine a prompt, fix a tool, or retire the agent.
+> **Why this matters:** behaviour mining closes the operate loop. Monitoring (Joule Studio, SAP Cloud ALM) tells you an agent needs attention; governance (AI Agent Hub) controls its lifecycle and approval; and behaviour mining (SAP Signavio) gives you the evidence to decide *what to change* — refine a prompt, fix a tool, or retire the agent.
 
 ## Summary
 
-We've seen how SAP Signavio turns raw execution traces into mined behaviour — real process flows, conformance to the expected process, and performance benchmarking across the landscape. Together with Joule Studio monitoring, Cloud ALM operations dashboards, the AI Agent Hub governance record, and the Cloud Identity Services access model, you now have the full picture of operating an agent responsibly at scale: build, monitor, govern, observe, and improve.
+We've seen how SAP Signavio turns raw execution traces into mined behaviour — real process flows, conformance to the expected process, and performance benchmarking across the landscape. Together with Joule Studio monitoring, SAP Cloud ALM operations dashboards, the AI Agent Hub governance record, and the SAP Cloud Identity Services access model, you now have the full picture of operating an agent responsibly at scale: build, monitor, govern, observe, and improve.
 
-That completes the hands-on workshop. You have operated an AI agent end to end: understood it, monitored it in Joule Studio, understood its governance in the AI Agent Hub, got familiar with its identity in Cloud Identity Services, observed it in Cloud ALM, and mined its behaviour with Signavio — the full operations and governance picture for enterprise AI agents on the SAP Business AI Platform.
+That completes the hands-on workshop. You have operated an AI agent end to end: understood it, monitored it in Joule Studio, understood its governance in the AI Agent Hub, got familiar with its identity in SAP Cloud Identity Services, observed it in SAP Cloud ALM, and mined its behaviour with SAP Signavio — the full operations and governance picture for enterprise AI agents on the SAP Business AI Platform.
 
 ## Further Study
 

@@ -18,7 +18,7 @@ At the end of this exercise, you'll have an understanding of how an agent's iden
 
 ## AI Agent Identity & Governance in SAP Landscapes
 
-The following diagram shows the major components of the SAP Joule integration from an IAM perspective at a leadership level. SAP Cloud Identity Services act as the central interface containing the SAP-landscape-relevant human identities and agent identities. SAP Cloud Identity Services integrates with the SAP applications in scope in an SAP-managed way. This architecture is a key pillar in the Agent Governance framework for an SAP landscape.
+The following diagram shows the major components of the Joule integration from an IAM perspective at a leadership level. SAP Cloud Identity Services act as the central interface containing the SAP-landscape-relevant human identities and agent identities. SAP Cloud Identity Services integrates with the SAP applications in scope in an SAP-managed way. This architecture is a key pillar in the Agent Governance framework for an SAP landscape.
 
 ![AI Agent Identity & Governance in SAP Landscapes reference architecture](images/04_reference-architecture.png)
 
@@ -43,7 +43,7 @@ SAP supports three categories of agents, each with a different level of administ
 
 - LOB agents: The system provisions LOB agents as part of SAP line-of-business solutions such as SAP S/4HANA Cloud or SAP SuccessFactors.
 - Custom agents: Customers or partners build agents, for example using Joule Studio.
-- Third-party agents: Third-party agents are external AI tools that connect to the SAP landscape through the agent gateway.
+- Third-party agents: Third-party agents are external AI tools that connect to the SAP landscape through the Agent Gateway.
 
 The system manages authorizations in two phases for increased security:
 
@@ -55,7 +55,7 @@ This two-phase approach ensures security even when workflows span multiple runti
 > [!NOTE]
 > Agents always act on behalf of a human user. The agent user is used to assign authorization policies and user groups to the agent. These assignments define what the agent can do. In a future release, agents will be able to act on their own behalf without a human user context.
 
-## Agents in Cloud Identity Services
+## Agents in SAP Cloud Identity Services
 
 In **SAP Cloud Identity Services**, you would navigate to the **Agents** tile in administration view to manage agents.
 

@@ -14,9 +14,9 @@ At the end of this exercise, you'll have successfully logged in to the systems y
 > | System | URL | Credentials |
 > | ---- | ---- | ---- |
 > | Joule Work + Joule Studio (ex1-5)| [https://747238487.eu10.sapdas.cloud.sap/new/conversations](https://747238487.eu10.sapdas.cloud.sap/new/conversations) | User `AC391473UXX` (your participant number) |
-> | SAP S/4HANA Public Cloud (ex6-11)| [https://my427029.s4hana.cloud.sap/](https://my427029.s4hana.cloud.sap/) | User `AC391473UXX` (your participant number)|
+> | SAP S/4HANA Cloud Public Edition (ex6-11)| [https://my427029.s4hana.cloud.sap/](https://my427029.s4hana.cloud.sap/) | User `AC391473UXX` (your participant number)|
 > | Joule Studio (ex6-11)| https://url.sap/fc8j65 | User `XP270-0NN` (your participant number) |
-> | SAP LeanIX — AI Agent Hub | https://url.sap/9rm72k | User `XP270-0NN` (your participant number) |
+> | SAP AI Agent Hub (SAP LeanIX) | https://url.sap/9rm72k | User `XP270-0NN` (your participant number) |
 > | SAP Cloud Identity Services | N/A | Presenter demo — no login required |
 > | SAP Cloud ALM | https://url.sap/a3ml53 | User `XP270-0NN` (your participant number) |
 > | SAP Signavio | https://url.sap/p851or | User `XP270-0NN` (your participant number) |
@@ -53,25 +53,25 @@ Take two minutes to understand what each system is for before we start.
 
 ![Joule Studio in Joule Work](images/00_joule-studio-in-joule-work.png)
 
-### SAP LeanIX AI Agent Hub
+### SAP AI Agent Hub
 
-👉 In a new tab, open the **SAP LeanIX** and sign in with the shared workspace credentials. From the LeanIX home, open the **AI Agent Hub** — this is where Exercises 3 takes place.
+👉 In a new tab, open the **SAP LeanIX** and sign in with the shared workspace credentials. From the SAP LeanIX home, open **SAP AI Agent Hub** — this is where Exercises 3 takes place.
 
 > [!NOTE]
 >
 > The first time you login, it is likely that you will need to set a job role and what you will use the system for. Select the appropriate options, e.g. *Enterprise Architect* and *Establish architecture transparency and practices* respectively and continue by selecting **Submit**.
 
-![SAP LeanIX AI Agent Hub home](images/00_leanix-ai-agent-hub-home.png)
+![SAP AI Agent Hub home](images/00_leanix-ai-agent-hub-home.png)
 
 ### SAP Cloud ALM
 
-👉 In a new tab, open **SAP Cloud ALM** and sign in with the shared workspace credentials. From the Cloud ALM home, navigate to the **Operations** tab. You'll find here the **AI Agent Monitoring** tile — this is where Exercises 5 take place.
+👉 In a new tab, open **SAP Cloud ALM** and sign in with the shared workspace credentials. From the SAP Cloud ALM home, navigate to the **Operations** tab. You'll find here the **AI Agent Monitoring** tile — this is where Exercises 5 take place.
 
 ![SAP Cloud ALM Operations tab](images/00_cloud-alm-operations-tab.png)
 
 ## Summary
 
-You now have access to Joule Studio, the SAP LeanIX AI Agent Hub and SAP Cloud ALM, you know your participant number, and you have a general idea of what each system in the landscape is for. In the next exercise we'll step back and look at what an agent actually *is* on the SAP Business AI Platform, and where all these systems fit in the reference architecture.
+You now have access to Joule Studio, SAP AI Agent Hub and SAP Cloud ALM, you know your participant number, and you have a general idea of what each system in the landscape is for. In the next exercise we'll step back and look at what an agent actually *is* on the SAP Business AI Platform, and where all these systems fit in the reference architecture.
 
 ## Further Study
 

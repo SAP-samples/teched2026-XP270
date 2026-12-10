@@ -1,10 +1,10 @@
 # Exercise 04 - Build, Test, Deploy and Operate an agentic solution with Joule Studio
 
-In this exercise, we will create a solution that would comprise of an agent and mcp servers that would interact with SAP S/4HANA Public Cloud to retrieve information on products. The solution would then be tested, deployed & monitored. You will also interact with the agent that you created in Joule Work Conversations.
+In this exercise, we will create a solution that would comprise of an agent and MCP servers that would interact with SAP S/4HANA Cloud Public Edition to retrieve information on products. The solution would then be tested, deployed & monitored. You will also interact with the agent that you created in Joule Work Conversations.
 
 ## Exercise 04.1 Create a solution via Joule Studio
 
-After completing these steps you would have created a solution that comprise of an agent and mcp servers that would interact with a SAP S/4HANA Public Cloud system to retrieve information on products.
+After completing these steps you would have created a solution that comprise of an agent and MCP servers that would interact with an SAP S/4HANA Cloud Public Edition system to retrieve information on products.
 Generate production-ready agentic solutions based on an approved specification.
 Joule Studio helps you create the solution that best meets your requirements.
 In this exercise you will create a custom Joule agent as solution.
@@ -31,14 +31,14 @@ To create an effective agent, you should define a clear intent statement by desc
 
 2. Create a new Solution
     - Name: `Read product information from SAP S/4HANA - AC391473UXX` (*Please make your user unique by appending your assigned number*)
-    - Description: `An AI agent that enables Sales Representatives to ask natural language questions about product master data from SAP S/4HANA Public Cloud Edition and receive instant, accurate answers.`
+    - Description: `An AI agent that enables Sales Representatives to ask natural language questions about product master data from SAP S/4HANA Cloud Public Edition and receive instant, accurate answers.`
     - Ensure that `"Quick Create"` is `not checked`
     <br>![](./images/2.CreateANewSolution.png)
 
 The Intent step shapes the entire solution that Joule Studio builds for you. A well-defined intent leads to more accurate requirements, better API selections, and a solution that closely matches your actual business needs.
 The Intent step consists of AI-driven discovery as well as clarifying questions (disambiguation).
 
-3. Interact with the Joule Studio Web Agent and clarify questions to provide additional context and information to provide enough context for creation of the intent.
+3. Interact with the Joule Studio Agent and clarify questions to provide additional context and information to provide enough context for creation of the intent.
 
 **AI-Driven Discovery**
 
@@ -63,7 +63,7 @@ These questions help Joule Studio understand your specific requirements before i
 - When discovery is complete, the results appear in the Intent Analysis Summary in the chat.
 
 
-> Note that the below are examples what the Joule Studio Web Agent might ask, there might well be other or additional questions and the questions might have varying choices.
+> Note that the below are examples what the Joule Studio Agent might ask, there might well be other or additional questions and the questions might have varying choices.
 
   - Which types of product information should Sales Representatives be able to ask about? **Specify**: `Basic Product Details`
       <br>
@@ -114,7 +114,7 @@ At the end you will get a **product-requirements-document.md** as artifact of th
       <br>
       <br>![](./images/12.CreateSpec.png)
 
-8. Interact with Joule Studio Agent to build the solution based on the Specification, PRD and Intent
+8. Interact with the Joule Studio Agent to build the solution based on the Specification, PRD and Intent
 
     - You can review and adjust the spec files before building. When ready, say "execute specification/specification.md" to start the implementation. **Specify**: `execute specification/specification.md`
       <br>
@@ -142,7 +142,7 @@ Building and assembling the solution with its artifacts might take some time. So
 
 ## Exercise 04.2 Observe the artifacts created and explore the tests generated
 
-After completing these steps you will have learnt more about the agent and mcp server created and the generated automated tests.
+After completing these steps you will have learnt more about the agent and MCP server created and the generated automated tests.
 The Testing step validates the solution before production deployment.
 Testing ensures your solution works as expected before it reaches production users. Catching issues here avoids disruptions to your business processes later.
 Joule Studio runs automated tests against the generated code and reports the results on the Testing page; you can also interact with the running agent on the Solution page to confirm it behaves as expected.
@@ -157,7 +157,7 @@ Further details on the **Testing** in Joule Studio can be found [here](https://h
     <br>
     <br>![](./images/15.AgentDetails-MCP.png) 
 
-2. Navigate to Solution Artifacts and Select the mcp server
+2. Navigate to Solution Artifacts and Select the MCP server
     <br>
     <br>![](./images/16.MCPDetails.png) 
 
@@ -245,7 +245,7 @@ After completing these steps you will learn how your agent is performing in the 
 
 ## Summary
 
-You've now created a solution comprising of an agent and mcp servers. You now understand the different steps for building an agent using Joule Studio, the lifecycle and are in a position to deploy, run and monitor the solution and agent.
+You've now created a solution comprising of an agent and MCP servers. You now understand the different steps for building an agent using Joule Studio, the lifecycle and are in a position to deploy, run and monitor the solution and agent.
 
 ## Developing with Joule Studio CLI
 

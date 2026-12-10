@@ -13,7 +13,7 @@ At the end of this exercise, you'll have an understanding of how agent telemetry
 > | ---- | ---- | ---- |
 > | SAP Cloud ALM | https://url.sap/a3ml53 | User `XP270-0NN` (your participant number) |
 
-## How telemetry gets to Cloud ALM
+## How telemetry gets to SAP Cloud ALM
 
 Session telemetry from SAP-managed agents flows automatically into **SAP Cloud ALM**, where it drives performance dashboards. This is the same execution data you saw in Joule Studio — but presented for operations: aggregated across agents, trended over time, and designed for someone watching the whole landscape rather than debugging a single solution.
 
@@ -29,7 +29,7 @@ Session telemetry from SAP-managed agents flows automatically into **SAP Cloud A
 
 **AI Agent Monitoring** is a unified observability solution that provides end-to-end visibility into the full lifecycle of AI agent execution. It brings together real-time session health tracking, distributed session tracing, performance analytics into a single operational view—covering everything from LLM calls and tool invocations, across every AI agent deployed in your tenant.
 
-👉 Open **SAP Cloud ALM** and sign in with the shared workspace credentials. From the Cloud ALM home, navigate to the **Operations** tab. You'll find here the **AI Agent Monitoring** tile
+👉 Open **SAP Cloud ALM** and sign in with the shared workspace credentials. From the SAP Cloud ALM home, navigate to the **Operations** tab. You'll find here the **AI Agent Monitoring** tile
 
 ![AI Agent Monitoring in SAP Cloud ALM](../ex0/images/00_cloud-alm-operations-tab.png)
 
@@ -80,7 +80,7 @@ In the **Configuration** section, we can review all the data and adjust if we wa
 
 ## Step 4 — Connect it back to what you've seen
 
-Now, in our Cloud ALM environment, we want to trace how the signals we observed relate to the actual agent activity captured in Joule Studio.
+Now, in our SAP Cloud ALM environment, we want to trace how the signals we observed relate to the actual agent activity captured in Joule Studio.
 
 👉 In AI Agent Monitoring, go to the ***billing-document-retrieval-xp270*** agent and select the session for ***October 22, 2026 at 3:48:58 PM***.
 
@@ -88,9 +88,9 @@ Now, in our Cloud ALM environment, we want to trace how the signals we observed 
 
 This will open the trace you want to investigate and we can see the Execution Flow. To view the trace details, select an individual step and choose the Trace Metrics button. A pop-up will display the relevant metrics for that step.
 
-![Trace in Cloud ALM](images/05_trace-3c6b4801de8478865de5274a4c1dec72.png)
+![Trace in SAP Cloud ALM](images/05_trace-3c6b4801de8478865de5274a4c1dec72.png)
 
-👉 Copy the Trace ID from the Cloud ALM trace (`3c6b4801de8478865de5274a4c1dec72`) and search for it in Joule Studio to locate the corresponding trace.
+👉 Copy the Trace ID from the SAP Cloud ALM trace (`3c6b4801de8478865de5274a4c1dec72`) and search for it in Joule Studio to locate the corresponding trace.
 
 👉 In Joule Studio, go to the agent's **Monitoring & Analytics** > **Traces** and search for the copied Trace ID.
 
@@ -103,10 +103,10 @@ This will open the trace you want to investigate and we can see the Execution Fl
 > [!Note]
 > This is the same trace we observed in exercise 5.
 
-👉 As you explore, map each Cloud ALM signal to its Joule Studio counterpart from Exercise 5. Note the agent traces in Joule Studio and compare them with what you see in Cloud ALM.
+👉 As you explore, map each SAP Cloud ALM signal to its Joule Studio counterpart from Exercise 5. Note the agent traces in Joule Studio and compare them with what you see in SAP Cloud ALM.
 
 > [!TIP]
-> The distinction here is about audience, not data. **Joule Studio** monitoring is where a *developer* validates a change or investigates a specific trace. **Cloud ALM** is where *operations* watches production health across many agents and decides when to escalate. When operations finds a failing run they cannot resolve, they hand the **trace ID** back to the developer — closing the loop you saw in Exercise 5.
+> The distinction here is about audience, not data. **Joule Studio** monitoring is where a *developer* validates a change or investigates a specific trace. **SAP Cloud ALM** is where *operations* watches production health across many agents and decides when to escalate. When operations finds a failing run they cannot resolve, they hand the **trace ID** back to the developer — closing the loop you saw in Exercise 5.
 
 ## Summary
 

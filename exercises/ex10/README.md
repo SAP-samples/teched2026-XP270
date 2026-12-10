@@ -6,14 +6,14 @@ Understanding these environments is the foundation for all subsequent exercises.
 
 After completing these steps you will have:
 
-- An overview of the Business AI Platform and the components relevant to this session (SAP's Agent Gateway, SAP Cloud Identity Services, and the already-deployed Joule agent)
-- Understood the end-to-end architecture: how a a thrid party client will eventually call through SAP's Agent Gateway to a Joule agent
+- An overview of the SAP Business AI Platform and the components relevant to this session (the Agent Gateway, SAP Cloud Identity Services, and the already-deployed Joule agent)
+- Understood the end-to-end architecture: how a a thrid party client will eventually call through the Agent Gateway to a Joule agent
 
 ## Clone this Repository
 
 The exercises use Bruno API collections and configuration files from this repository. Clone it to your local machine before proceeding.
 
-1. Open a Terminal or the Powershell and run:
+1. Open a Terminal or the PowerShell and run:
 
 ```bash
 git clone https://github.com/SAP-samples/teched2026-XP270.git
@@ -54,9 +54,9 @@ Before diving into the hands-on steps, familiarize yourself with the reference a
 
 2. Search for and explore the following two reference architectures:
    - **Agentic AI & AI Agents on SAP Business AI Platform** — the foundational architecture for SAP's agent ecosystem
-   - **Gemini Enterprise Integration with Joule Agents** — describes how Gemini Enterprise connects to SAP agents through SAP's Agent Gateway
+   - **Gemini Enterprise Integration with Joule Agents** — describes how Gemini Enterprise connects to SAP agents through the Agent Gateway
 
-3. As you read, look for the components you will encounter in the exercises ahead: SAP's Agent Gateway, Joule Agents out of the Autonomouse Enterprise and Gemini Enterprise.
+3. As you read, look for the components you will encounter in the exercises ahead: the Agent Gateway, Joule Agents out of the Autonomouse Enterprise and Gemini Enterprise.
 
 <details>
 <summary>Solution — SAP Architecture Center links</summary>
@@ -70,4 +70,4 @@ Before diving into the hands-on steps, familiarize yourself with the reference a
 
 You now have a clear picture of the end-to-end architecture and the key components you will work with.
 
-Continue to - [Exercise 11 - Call the Joule Agent via SAP's Agent Gateway](../ex11/README.md)
+Continue to - [Exercise 11 - Call the Joule Agent via the Agent Gateway](../ex11/README.md)

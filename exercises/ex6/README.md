@@ -1,6 +1,6 @@
-# Exercise 06 - Govern your agent in the SAP LeanIX - AI Agent Hub
+# Exercise 06 - Govern your agent in SAP AI Agent Hub
 
-Now that we understand our agent and can see it is healthy in Joule Studio, we switch hats. Joule Studio only sees the agents it runs; as the AI Governance Center of Excellence, we need the whole picture — every agent, MCP server, and LLM across the landscape — and a way to formally approve each one for production. That is what the **SAP LeanIX - AI Agent Hub** gives us.
+Now that we understand our agent and can see it is healthy in Joule Studio, we switch hats. Joule Studio only sees the agents it runs; as the AI Governance Center of Excellence, we need the whole picture — every agent, MCP server, and LLM across the landscape — and a way to formally approve each one for production. That is what **SAP AI Agent Hub** (built on SAP LeanIX) gives us.
 
 At the end of this exercise, you'll be familiar with the agent information available in AI Agent Hub, the discovery of agents, the fact sheet structure, and analytics available for an agent.
 
@@ -10,18 +10,18 @@ At the end of this exercise, you'll be familiar with the agent information avail
 >
 > | System | URL | Credentials |
 > | ---- | ---- | ---- |
-> | SAP LeanIX — AI Agent Hub | https://url.sap/9rm72k | User `XP270-0NN` (your participant number) |
+> | SAP AI Agent Hub (SAP LeanIX) | https://url.sap/9rm72k | User `XP270-0NN` (your participant number) |
 
 ## Background
 
-The AI Agent Hub automatically discovers agents from connected systems: standard SAP agents, custom agents deployed on Joule Studio, and third-party agents from platforms such as Microsoft Entra ID, Google Cloud, and AWS Bedrock. Whatever its origin, every agent goes through the same review-and-approve process before it enters the governed inventory. The Joule Studio finance agent has been discovered and is waiting for you.
+The AI Agent Hub automatically discovers agents from connected systems: standard SAP agents, custom agents deployed on Joule Studio, and third-party agents from platforms such as Microsoft Entra ID, Google Cloud, and Amazon Bedrock. Whatever its origin, every agent goes through the same review-and-approve process before it enters the governed inventory. The Joule Studio finance agent has been discovered and is waiting for you.
 
 > [!NOTE]
-> Everyone shares one LeanIX workspace, so use your participant number (`XP270-0NN`) to find the agent throughout this exercise.
+> Everyone shares one SAP LeanIX workspace, so use your participant number (`XP270-0NN`) to find the agent throughout this exercise.
 
 ## Step 1 — Orient yourself in the AI Agent Hub
 
-👉 In **SAP LeanIX**, open the [**AI Agent Hub Dashboard** ](https://de-6.leanix.net/trainingsystemarchitects/dashboard/529c2cda-ea2c-463c-bb5c-d24e1e7e8960) and get familiar with all the data available to us: **AI Landscape Overview**, **SAP Connections** feeding discovery data in — including Joule Studio, SAP Cloud ALM, and Signavio, the status of our AI Agent Discovery, verification of agents, analytics, etc. There is a lot of valuable data here.
+👉 In **SAP LeanIX**, open the [**AI Agent Hub Dashboard** ](https://de-6.leanix.net/trainingsystemarchitects/dashboard/529c2cda-ea2c-463c-bb5c-d24e1e7e8960) and get familiar with all the data available to us: **AI Landscape Overview**, **SAP Connections** feeding discovery data in — including Joule Studio, SAP Cloud ALM, and SAP Signavio, the status of our AI Agent Discovery, verification of agents, analytics, etc. There is a lot of valuable data here.
 
 ![The AI Agent Hub Dashboard in SAP LeanIX](images/03_ai-agent-hub-dashboard.png)
 
@@ -43,7 +43,7 @@ The AI Agent Hub automatically discovers agents from connected systems: standard
 👉 Navigate to the **Details** tab and note two links in particular:
 
 - the **Joule Studio link**, which opens the agent project you explored in Exercise 5;
-- the **Cloud Identity Services link**, which shows the agent's **identity record** — confirming the agent has a registered identity, so authentication, access policies, and user authorizations can be managed there. You will not have access to the Cloud Identity Services but screenshots have been provided in the workshop material for reference.
+- the **SAP Cloud Identity Services link**, which shows the agent's **identity record** — confirming the agent has a registered identity, so authentication, access policies, and user authorizations can be managed there. You will not have access to the SAP Cloud Identity Services but screenshots have been provided in the workshop material for reference.
 
 > [!IMPORTANT]
 > **Why this matters:** the Details page shows whether the agent runs in a **productive** environment. If it does, real users may already be interacting with it — potentially against live SAP S/4HANA Cloud data — before any governance review has taken place. That is exactly the gap that an Enterprise Architect should be closing.
@@ -71,7 +71,7 @@ We've seen how to discover the Billing Document Retrieval agent in the AI Agent 
 
 > **This is your audit trail.** Every field change, subscription update, and verification decision is recorded here. This is what a complete governance record looks like when you have finished today's exercises.
 
-## Step 4 — Agent Analytics in LeanIX
+## Step 4 — Agent Analytics in SAP LeanIX
 
 SAP LeanIX gets agent usage data from SAP Cloud ALM. This allows Enterprise Architects to understand how agents are being used, track their activity, and make informed governance decisions based on real usage metrics.
 
@@ -79,7 +79,7 @@ SAP LeanIX gets agent usage data from SAP Cloud ALM. This allows Enterprise Arch
 
 ![Agent Analytics tab](images/03_billing-adjustment-agent-analytics.png)
 
-There is also a connection with SAP Signavio where we can see if mining is active for the agent. Similar to Cloud ALM, we can access SAP Signavio directly by selecting the **Agent Behaviour on SAP Signavio** button.
+There is also a connection with SAP Signavio where we can see if mining is active for the agent. Similar to SAP Cloud ALM, we can access SAP Signavio directly by selecting the **Agent Behaviour on SAP Signavio** button.
 
 ![SAP Signavio mining status for the agent](images/03_agent-signavio-status.png)
 
@@ -88,7 +88,7 @@ There is also a connection with SAP Signavio where we can see if mining is activ
 
 ## Summary
 
-In this exercise, you have explored two agents: the Billing Document Retrieval agent and the Billing Adjustment Agent, one recently added and the other an existing governed agent. You have located them in the inventory, reviewed their fact sheets, examined their relations and analytics, and understood how SAP Cloud ALM and SAP Signavio integrate with LeanIX to provide usage and mining data.
+In this exercise, you have explored two agents: the Billing Document Retrieval agent and the Billing Adjustment Agent, one recently added and the other an existing governed agent. You have located them in the inventory, reviewed their fact sheets, examined their relations and analytics, and understood how SAP Cloud ALM and SAP Signavio integrate with SAP LeanIX to provide usage and mining data.
 
 ## Further Study
 
